@@ -1,4 +1,5 @@
 <div>
+Please see [Colecovision Requirements](Colecovision-requirements) for all the original requirements.
 
 ### Requirements Status
 
