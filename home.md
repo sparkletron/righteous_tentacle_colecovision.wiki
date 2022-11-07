@@ -17,6 +17,7 @@ The goal, is to create a fully functional Colecovision that is identical to the 
 * 8/16/24/32K ROM CART
 * Expansion Port
 * 2 Controller Ports (Atari/Sega compatible)
+* RF Video out only
 
 ### Table of Contents
 
