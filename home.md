@@ -1,3 +1,5 @@
+## Reverse Engineering The Colecovision
+
 ### Idea
 
 This project is about the process of reverse engineering a system. The process being how to setup a project, document it, and accomplish the goal.
