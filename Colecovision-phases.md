@@ -1,3 +1,9 @@
-1. Test all hardware obtained for project for functionally described in datasheets or observed in use.
-2. Reverse Engineer Hardware
-3. Build New Console board
+# LSI Project Info
+
+## Obtain hardware - Phase 1
+
+## Test hardware - Phase 2
+
+## Reverse engineer original console - Phase 3
+
+## Build LSI console - Phase 4
