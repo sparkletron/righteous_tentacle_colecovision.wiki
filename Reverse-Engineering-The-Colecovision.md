@@ -18,4 +18,6 @@ The goal, create a fully functional Colecovision that is identical to the origin
 * Expansion Port
 * 2 Controller Ports (Atari/Sega compatible)
 
-* TOC {:toc}
+### Table of Contents
+* [Requirements](Colecovision-requirements)
+* [Phases](Colecovision-phases)
