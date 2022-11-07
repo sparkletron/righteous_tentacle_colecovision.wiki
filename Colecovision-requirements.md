@@ -7,7 +7,7 @@
 
 <span dir="">Requirements </span>
 
-1. <span dir="">Obtain hardware - done (see todo) </span>
+1. <span dir="">Obtain hardware </span>
 2. <span dir="">Test hardware </span>
    1. <span dir="">All hardware will be tested using an microcontroller to adapter board. </span>
    2. <span dir="">C libraries under the MIT license will be written to interface from the microcontroller to the chip under test. </span>
