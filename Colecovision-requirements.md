@@ -11,11 +11,18 @@
 
 1. <span dir="">Obtain hardware </span>_- Phase 1_
 2. <span dir="">Test hardware </span>- _Phase 2_
-   1. <span dir="">All hardware will be tested using an microcontroller to adapter board. </span>
-   2. <span dir="">C libraries under the MIT license will be written to interface from the microcontroller to the chip under test. </span>
-   3. <span dir="">Main application will call the C library and test all chip functions. </span>
-   4. <span dir="">Software/Visual checks that it passes. </span>
-   5. All sources posted to github under MIT license
+   1. Test Consoles
+      1. Check for I/O issues
+      2. Check for Sound issues
+      3. Check for Video issues
+      4. Check for misc issues.
+      5. Repair as needed.
+   2. Test Obsolete components
+      1. <span dir="">All hardware will be tested using an microcontroller to adapter board. </span>
+      2. <span dir="">C libraries under the MIT license will be written to interface from the microcontroller to the chip under test. </span>
+      3. <span dir="">Main application will call the C library and test all chip functions. </span>
+      4. <span dir="">Software/Visual checks that it passes. </span>
+      5. All sources posted to github under MIT license
 3. <span dir="">Reverse engineer original console </span>- _Phase 3_
    1. Remove all components from PCB
    2. <span dir="">Create documentation of all steps</span>.
