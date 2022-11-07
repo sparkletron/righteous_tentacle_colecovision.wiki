@@ -1,3 +1,5 @@
+Please see [Colecovision requirements](Colecovision-requirements) for details on what goes on in the phases and for a status of the requirements.
+
 [[_TOC_]]
 
 ## Phase 1 - Obtain hardware
@@ -8,7 +10,7 @@ Obtain two Colecovision consoles for the effort. These need to be similar in rev
 
 All obtained hardware will need to be tested. Any broken hardware will need to be repaired.
 
-## Phase 3  - Test Used Parts
+## Phase 3 - Test Used Parts
 
 All obsolete parts purchased used will also need to be tested. This requires that test rigs are created.
 
