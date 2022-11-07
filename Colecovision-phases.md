@@ -30,4 +30,4 @@ Once the schematic is complete a PCB can be generated. From there a 3D printed c
 
 All steps to build the console will be documented, and any log info cleaned up.
 
-[Go Back to Main Page](Reverse-Engineering-The-Colecovision)
+[Go Back to Main Page](Home)
