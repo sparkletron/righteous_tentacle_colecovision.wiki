@@ -1,11 +1,13 @@
 <div>
 
-<span dir="">PHASE 1  </span>
+## <span dir="">PHASE 1  </span>
 
 </div>
 <div>
 
-<span dir="">Requirements </span>
+[[_TOC_]]
+
+### <span dir="">Requirements </span>
 
 1. <span dir="">Obtain hardware </span>
 2. <span dir="">Test hardware </span>
@@ -25,5 +27,7 @@
    3. <span dir="">3D printed enclosure </span>
    4. <span dir="">100% compatible (minus expansion port). </span>
    5. <span dir="">Must meet or exceed original design in reliability. </span>
+
+### Requirements Status
 
 </div>
