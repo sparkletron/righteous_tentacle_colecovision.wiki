@@ -2,16 +2,30 @@
 
 ## Phase 1 - Obtain hardware
 
-Hardware for this project was obtained from a few sources. The original console came from a Thrift Store local to me. Had no controllers so I designed a one that can be 3D printed and uses a single sided PCB. The layout is similar to a NES/SNES controller. 
+Obtain two Colecovision consoles for the effort. These need to be similar in revision.
 
-The second console came from Ebay, it is the one being used for the disassembly. It came with 2 original controllers. 
+## Phase 2 - Test Console hardware
 
-They needed some work, the Thrift store unit needed a few 74 logic chips replaced. The Ebay one needed nothing actually, though I did replace the VRAM due to it not operating correctly with a exact 5 volt rail. Very odd, it only liked +5.2. 12 was fine, it would corrupt the graphics at v5.0. Maybe I had a drop in cable? Either way solved the problem before moving forward with Phase 3.
+All obtained hardware will need to be tested. Any broken hardware will need to be repaired.
 
-## Phase 2 - Test hardware
+## Phase 3  - Test Used Parts
 
-## Phase 3 - Reverse engineer original console
+All obsolete parts purchased used will also need to be tested. This requires that test rigs are created.
 
-## Phase 4 - Build LSI console
+## Phase 4 - Tear Down Console
+
+One console will be used as a example of a fully operational unit. The other will be used to reverse engineer by taking it apart fully. Fully meaning every nut, bolt, case part, and all the components from PCB will be removed.
+
+## Phase 5 - Reverse engineer original console
+
+The console that is torn down will be photographed. From there the PCB will be traced and a schematic will be generated. All components will be identified, checked and cataloged.
+
+## Phase 6 - Build LSI console
+
+Once the schematic is complete a PCB can be generated. From there a 3D printed case, and power supply will be created.
+
+## Phase 7 - Document
+
+All steps to build the console will be documented, and any log info cleaned up.
 
 [Go Back to Main Page](Reverse-Engineering-The-Colecovision)
