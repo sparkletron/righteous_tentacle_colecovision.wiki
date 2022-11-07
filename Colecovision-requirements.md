@@ -48,6 +48,6 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
    3. Create Wiki to contain all manuals
    4. Clean up progress wiki.
 
-[Go Back to Main Page](Reverse-Engineering-The-Colecovision)
+[Go Back to Main Page](Home)
 
 </div>
