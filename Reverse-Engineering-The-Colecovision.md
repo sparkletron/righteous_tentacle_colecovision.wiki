@@ -21,3 +21,4 @@ The goal, is to create a fully functional Colecovision that is identical to the 
 * [Requirements](Colecovision-requirements)
 * [Requirements Status](Colecovision-Requirements-Status)
 * [Phases](Colecovision-phases)
+* [Tear Down Guide](Tear-down-walk-through-and-notes)
