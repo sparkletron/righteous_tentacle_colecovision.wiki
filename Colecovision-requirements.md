@@ -1,6 +1,6 @@
 <div>
 
-## <span dir="">PHASE 1  </span>
+## LSI Original Replacement Design
 
 </div>
 <div>
