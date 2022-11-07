@@ -4,8 +4,6 @@ This project is about the process of reverse engineering a system. The process b
 
 The goal, is to create a fully functional Colecovision that is identical to the original. With documentation on how to to reverse the system, build the system, and operate the system. In conjunction with technical information including a schematic of the system, pcb of the system, mechanical case, bill of materials, and any external accessories needed for operation.
 
-<insert pic of coleco here>
-
 ### Specifications
 
 * Z80 processor @ 3.56 Mhz
@@ -19,5 +17,7 @@ The goal, is to create a fully functional Colecovision that is identical to the 
 * 2 Controller Ports (Atari/Sega compatible)
 
 ### Table of Contents
+
 * [Requirements](Colecovision-requirements)
+* [Requirements Status](Colecovision-Requirements-Status)
 * [Phases](Colecovision-phases)
