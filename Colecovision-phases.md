@@ -1,4 +1,4 @@
-Please see [Colecovision requirements](Colecovision-requirements) for details on what goes on in the phases and for a status of the requirements.
+Please see [Colecovision requirements](Colecovision-requirements) for details on what goes on in the phases. See  [Colecovision requirements status](Colecovision-Requirements-Status) and for a status of the requirements.
 
 [[_TOC_]]
 
