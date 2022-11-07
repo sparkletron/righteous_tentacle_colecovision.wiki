@@ -5,6 +5,8 @@
 </div>
 <div>
 
+Please see [Colecovision requirements status](Colecovision-requirements-status) page for status details.
+
 [[_TOC_]]
 
 ### <span dir="">Requirements </span>
