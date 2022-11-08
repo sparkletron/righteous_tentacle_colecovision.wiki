@@ -14,7 +14,7 @@ The process of taking the Colecovision down to the final result took a few days.
 
 First and simplest part is to take apart the console enclosure. I wont go into depth on this. The unit uses 8 number 2 Philips screws to attach the bottom to the top. The front panel has 3 number 2 Philips screws under it holding it on. Do not remove the front panel screws. The sticker is not replaceable. Only remove the 8 bottom screws and gently pull the bottom piece of the shell while pulling the top forwards while lifting up. This will un-clip the front panel around the bottom piece and give access to the internals.
 
-<img src="uploads/3d948d31ad485eb926bd2f5218737278/IMG_20221107_182352295_HDR.jpg" width="250" height="250">
+<img src="uploads/3d948d31ad485eb926bd2f5218737278/IMG_20221107_182352295_HDR.jpg" width="300" height="400">
 
 #### PCB removal
 
