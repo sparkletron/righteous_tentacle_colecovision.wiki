@@ -1,4 +1,4 @@
-[[__TOC__]]
+[[_TOC_]]
 ### Process
 
 The methods are pretty conventional for this tear down. The enclosure is a plastic that is held together by screws. The PCB is mounted with screws and RF shielding. PCB is a double layer board of decent density.
