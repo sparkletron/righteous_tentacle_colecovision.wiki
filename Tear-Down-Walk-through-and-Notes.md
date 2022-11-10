@@ -34,7 +34,7 @@ With the enclosure removed the PCB will be attached to the bottom piece. The PCB
 
 ### PCB Tear Down
 
-#### Remove RF sub-assembly. 
+#### RF sub-assembly Removal. 
 
 Solder wick is your friend for this assembly. I recommend the Techspray Prowick 1811-25F. It works well, has plenty of flux and is the right thickness for most jobs. First, pop the top cover off the RF sub-assembly. The metal shell will need to have all the solder removed from it. There are 6 tabs that attach the sub RF modulator board to the metal casing. Carefully unsolder these, then flip the board over. There will be 5 tabs from the metal casing attaching it to the main PCB. Carefully unsolder these as well, use plenty of heat. Next a row of 8 pins needs to be unsoldered. These electrically connect the main board to the RF board. They are the only single inline row between the metal tabs unsoldered previously. Be mindful of these since they are contained in a plastic shell. Once this is all unsoldered, the board will be removable. Though it maybe a bit tough, but you will not have to rip it out. Double check everything as you gently pry the sub assembly off.
 
