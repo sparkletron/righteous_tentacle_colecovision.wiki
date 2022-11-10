@@ -26,9 +26,9 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
    4. <span dir="">Software/Visual checks that it passes. </span>
    5. All sources posted to github under MIT license
 4. Phase 4 - Tear Down Console
-   1. Remove all components from PCB
+   1. Remove PCB from enclosure.
    2. Document HowTo Take apart console.
-   3. Document and test all components
+   3. Remove all components from PCB
    4. Create Bill of Materials
 5. Phase 5 - <span dir="">Reverse engineer original console</span>
    1. <span dir="">Create documentation of all steps</span>.
