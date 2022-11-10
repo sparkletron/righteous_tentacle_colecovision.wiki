@@ -26,7 +26,11 @@ The console that is torn down will be photographed. From there the PCB will be t
 
 Once the schematic is complete a PCB can be generated. From there a 3D printed case, and power supply will be created.
 
-## Phase 7 - Document
+## Phase 7 - Testing
+
+After the system is complete. Test each assembly created against its original version.
+
+## Phase 8 - Document
 
 All steps to build the console will be documented, and any log info cleaned up.
 
