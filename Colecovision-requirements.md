@@ -31,9 +31,12 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
    3. Remove all components from PCB
    4. Create Bill of Materials
 5. Phase 5 - <span dir="">Reverse engineer original console</span>
-   1. <span dir="">Create documentation of all steps</span>.
-   2. <span dir="">Create schematics from PCB (reverse engineer) </span>
-   3. <span dir="">Verify with </span>other sources
+   1. Trace each PCB connection to its end points.
+      1. Capture in KiCad for reverse engineered schematic
+   2. Add all components in KiCad to there original end points.
+   3. <span dir="">Create documentation of all steps</span>.
+   4. <span dir="">Create usable schematics </span>from KiCad by cleaning up and organizing reverse engineer schematic.
+   5. <span dir="">Verify with </span>other sources from online.
 6. Phase 6 - <span dir="">Build LSI console</span>
    1. Create PCB based on original.
    2. <span dir="">PCB </span>will fit in the original case.
@@ -42,7 +45,16 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
       1. Design decision: buy premade or 3D print and create. Needs research.
    5. <span dir="">100% compatible with the original Colecovision and its accessories. </span>
    6. <span dir="">Must meet or exceed original design in reliability.</span>
-7. Phase 7 - Document
+7. Phase 7 - Testing LSI console
+   1. Test fit PCB to 3D printer case
+   2. Test fit PCB to original case
+   3. Test PCB functionality vs control PCB
+   4. Test Power supply for load.
+   5. Check and document digital logic
+   6. Check and document Analog signal paths
+   7. Test complete system for functionality
+   8. Check system fitment vs original.
+8. Phase 7 - Document
    1. Create User Manual
    2. Create Build Manual
    3. Create Wiki to contain all manuals
