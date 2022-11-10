@@ -1,7 +1,7 @@
 [[_TOC_]]
 ### What is this
 
-This is not a step by step on how to do this. Its just my notes on the big stuff, a blog of sort.
+This is not a step by step on how to do this. Its just my notes on the big stuff, a blog of sort. This is also the first time I'm reverse engineering a console to this level AND documenting it. I frankly started this before creating the wiki. Which means I'll have missed something to document and don't have the exact pics I'd like to have. I have tried to recreate as much as I can.
 
 ### Process
 
@@ -40,5 +40,8 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 
 <img src="pics/tear_down/IMG_20220904_121802770.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20220904_121731437.jpg" width="33%" height="33%">
+
+#### First Layer Removal
+##### ICS
 
 [Go Back to Main Page](Home)
