@@ -33,7 +33,7 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
    4. Create Bill of Materials
 -  Phase 5 - <span dir="">Reverse engineer original console</span>
    1. Trace each PCB connection to its end points.
-      1. Capture in KiCad for reverse engineered schematic
+      - Capture in KiCad for reverse engineered schematic
    2. Add all components in KiCad to there original end points.
    3. <span dir="">Create documentation of all steps</span>.
    4. <span dir="">Create usable schematics </span>from KiCad by cleaning up and organizing reverse engineer schematic.
@@ -43,7 +43,7 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
    2. <span dir="">PCB </span>will fit in the original case.
    3. Create <span dir="">3D printed enclosure</span> without trays.
    4. Use a modern SMPS and design it as a external block with the same connector.
-      1. Design decision: buy premade or 3D print and create. Needs research.
+      - Design decision: buy premade or 3D print and create. Needs research.
    5. <span dir="">100% compatible with the original Colecovision and its accessories. </span>
    6. <span dir="">Must meet or exceed original design in reliability.</span>
 -  Phase 7 - Testing
