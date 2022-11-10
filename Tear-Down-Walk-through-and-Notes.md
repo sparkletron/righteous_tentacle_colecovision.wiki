@@ -41,7 +41,12 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 <img src="pics/tear_down/IMG_20220904_121802770.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20220904_121731437.jpg" width="33%" height="33%">
 
-#### First Layer Removal
+#### Component Removal
+##### Mechanical
+##### Capacitors
+##### Resistors
+##### Inductors
+##### Transistors
 ##### ICS
 
 [Go Back to Main Page](Home)
