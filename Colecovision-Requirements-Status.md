@@ -12,7 +12,10 @@ Please see [Colecovision Requirements](Colecovision-requirements) for all the or
    4. All Chips pass test applications run. Essentially a visual and auditory comparison since the outputs can't be sampled easily.
    5. Software posted under MIT license, all source code, PCB files, and development board available.
 4. _(Phase 4 - Tear Down Cosole) The process is on going._
-   1. All components have been removed from the PCB.
+   1. PCB removed from enclosure.
+   2. _Document in process_
+   3. All components have been removed from the PCB.
+   4. _Bill of materials in progress_
 
 All other Requirements have not been started.
 
