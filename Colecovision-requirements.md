@@ -5,7 +5,7 @@
 </div>
 <div>
 
-Please see [Colecovision requirements status](Colecovision-requirements-status) page for status details.
+Each Phase and requirement is tied to an issue. Click on the issue number to see its status.
 
 [[_TOC_]]
 
