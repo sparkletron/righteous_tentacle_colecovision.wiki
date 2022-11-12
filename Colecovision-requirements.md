@@ -11,15 +11,18 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
 
 ### <span dir="">Requirements </span>
 
-- Phase 1 - <span dir="">Obtain hardware </span>
+- Phase 1 - <span dir="">Obtain hardware </span>#18
   1. Get 2 consoles, close in revision, for project. 1 for control, the other to reverse.
-- Phase 2 - <span dir="">Test Console hardware </span>#1
+  2. Obtain IC's that are no longer manufactured
+     1. VDP
+     2. Sound chip
+- Phase 2 - <span dir="">Test Console hardware </span>#19
   1. Check for I/O issues
   2. Check for Sound issues
   3. Check for Video issues
   4. Check for misc issues.
-  5. Repair as needed.
-- Phase 3 - Test Used Parts
+  5. Repair as needed. #17 
+- Phase 3 - Test Used Parts #20
   1. <span dir="">All hardware will be tested using an microcontroller to adapter board. </span>
   2. <span dir="">C libraries under the MIT license will be written to interface from the microcontroller to the chip under test. </span>
   3. <span dir="">Main application will call the C library and test all chip functions. </span>
@@ -27,18 +30,17 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
   5. All sources posted to github under MIT license
 - Phase 4 - Tear Down Console
   1. Remove PCB from enclosure. #2
-  2. Document HowTo Take apart console. #16 
-  3. Remove all components from PCB. #3 #4 #5 #6 
-  4. Create Bill of Materials #9 
-  5. Test all components
+  2. Document HowTo Take apart console. #16
+  3. Remove all components from PCB. #3 #4 #5 #6
+  4. Create Bill of Materials #9
+  5. Test all components #21
 - Phase 5 - <span dir="">Reverse engineer original console</span>
   1. Trace each PCB connection to its end points. #8
      - Capture in KiCad for reverse engineered schematic
-  2. Add all components in KiCad to there original end points.
-  3. <span dir="">Create documentation of all steps</span>.
-  4. Create high resolution scan of PCB. #7
-  5. <span dir="">Create usable schematics </span>from KiCad by cleaning up and organizing reverse engineer schematic.
-  6. <span dir="">Verify with </span>other sources from online.
+  2. <span dir="">Create documentation of all steps</span>. #23
+  3. Create high resolution scan of PCB. #7
+  4. <span dir="">Create usable schematics </span>from KiCad by cleaning up and organizing reverse engineer schematic. #22
+  5. <span dir="">Verify with </span>other sources from online. #24
 - Phase 6 - <span dir="">Build LSI console</span>
   1. Create PCB based on original.
   2. <span dir="">PCB </span>will fit in the original case.
@@ -56,7 +58,7 @@ Please see [Colecovision requirements status](Colecovision-requirements-status) 
   6. Check and document Analog signal paths
   7. Test complete system for functionality
   8. Check system fitment vs original.
-- Phase 7 - Document
+- Phase 8 - Document
   1. Create User Manual
   2. Create Build Manual #15
   3. Create Wiki to contain all manuals
