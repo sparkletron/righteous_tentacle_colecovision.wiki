@@ -42,27 +42,26 @@ Each Phase and requirement is tied to an issue. Click on the issue number to see
   4. <span dir="">Create usable schematics </span>from KiCad by cleaning up and organizing reverse engineer schematic. #22
   5. <span dir="">Verify with </span>other sources from online. #24
 - Phase 6 - <span dir="">Build LSI console</span>
-  1. Create PCB based on original.
-  2. <span dir="">PCB </span>will fit in the original case.
-  3. Create <span dir="">3D printed enclosure</span> without trays.
-  4. Use a modern SMPS and design it as a external block with the same connector.
+  1. Create PCB based on original, that fit original case. #25 
+  3. Create <span dir="">3D printed enclosure</span> without trays. #26
+  4. Use a modern SMPS and design it as a external block with the same connector. #27
      - Design decision: buy premade or 3D print and create. Needs research.
-  5. <span dir="">100% compatible with the original Colecovision and its accessories. </span>
-  6. <span dir="">Must meet or exceed original design in reliability.</span>
+  5. <span dir="">100% compatible with the original Colecovision and its accessories. </span> #28
+  6. <span dir="">Must meet or exceed original design in reliability.</span> #28
 - Phase 7 - Testing
-  1. Test fit PCB to 3D printer case
-  2. Test fit PCB to original case
-  3. Test PCB functionality vs control PCB
-  4. Test Power supply for load.
-  5. Check and document digital logic
-  6. Check and document Analog signal paths
-  7. Test complete system for functionality
-  8. Check system fitment vs original.
+  1. Test fit PCB to 3D printer case #29
+  2. Test fit PCB to original case #30
+  3. Test PCB functionality vs control PCB #31
+  4. Test Power supply for load. #32
+  5. Test complete system for functionality #33
+  6. Check system fitment vs original. #34
 - Phase 8 - Document
-  1. Create User Manual
-  2. Create Build Manual #15
-  3. Create Wiki to contain all manuals
-  4. Clean up progress wiki.
+  1. Create User Manual #36
+  2. Check and document digital logic. #35
+  3. Check and document Analog signal paths #37
+  4. Create Build Manual #15
+  5. Create Wiki to contain all manuals #38
+  6. Clean up progress wiki. #39
 
 [Go Back to Main Page](Home)
 
