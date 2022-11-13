@@ -48,7 +48,7 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 
 ##### Mechanical
 
-<img src="pics/tear_down/IMG_20221107_182516151_HDR.jpg" width="33%" height="33%">
+<img src="pics/tear_down/IMG_20221107_183453519_HDR.jpg" width="33%" height="33%">
 
 Few components are mechanical. These consist of a power switch, reset switch, cartridge port, 2 DB9 Joystick ports, and 4 wire power connector. Power switch is un-soldered by removing its 6 electrical connections and its two tabs. Reset switch is 4 electrical connections, though its plastic so care is needed. The cartridge port is riveted to the PCB. A 3/8th inch drill bit is need to drill the rivets out from the PCB side. Be careful to not damage the board. The solder connections on the bottom can be un-soldered, or a heat gun can be use. Be mindful of the plastic. DB9 Joystick ports are just 9 pin connectors. They can be un-soldered using solder wick and an iron. The wires of the 4 wire power connector are removed using solder wick as well.
 
