@@ -11,7 +11,7 @@ The methods are pretty conventional for this tear down. The enclosure is a plast
 
 <img src="pics/control_unit/IMG_20221109_202942104_HDR.jpg" width="50%" height="50%">
 
-The process of taking the Colecovision down to the final result took a few days. The final result is every single piece of the unit being separated from the assembly. Only issues were the loss of the front sticker (on purpose) and breaking the z80 CPU (not on purpose). Other wise all parts are documented, organized and marked. The control device also exists and has a identical board revision so any issues in the process can be corrected by checking the control.
+Reason for removing the components from the PCB is to trace all the of the connections. The nature of a double sided PCB is the top mounted through hole parts hide traces and make the effort harder. The process of taking the Colecovision down to the final result took a few days. The final result is every single piece of the unit being separated from the assembly. Only issues were the loss of the front sticker (on purpose) and breaking the z80 CPU (not on purpose). Other wise all parts are documented, organized and marked. The control device also exists and has a identical board revision so any issues in the process can be corrected by checking the control.
 
 ### Start
 
@@ -42,11 +42,29 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 <img src="pics/tear_down/IMG_20220904_121731437.jpg" width="33%" height="33%">
 
 #### Component Removal
+
 ##### Mechanical
+
+Few components are mechanical. These consist of a power switch, reset switch, cartridge port, 2 DB9 Joystick ports, and 4 wire power connector. Power switch is un-soldered by removing its 6 electrical connections and its two tabs. Reset switch is 4 electrical connections, though its plastic so care is needed. The cartridge port is riveted to the PCB. A 3/8th inch drill bit is need to drill the rivets out from the PCB side. Be careful to not damage the board. The solder connections on the bottom can be un-soldered, or a heat gun can be use. Be mindful of the plastic. DB9 Joystick ports are just 9 pin connectors. They can be un-soldered using solder wick and an iron. The wires of the 4 wire power connector are removed using solder wick as well.
+
 ##### Capacitors
+
+Most capacitors are a ceramic type. Very few are electrolytic. All of these can be un-soldered any way you see fit since they are all radial type 2 terminal device. Used a desoldering gun.
+
 ##### Resistors
+
+All the resistors are 1/4 watt carbon type. All of these can be un-soldered any way you see fit since they are all axle type 2 terminal device. Used a desoldering gun.
+
 ##### Inductors
+
+Most inductors are a dipped package type. They are un-soldered with any tools. The wire round ferrite cores on the main PCB can be un-soldered any way that doesn't damage the board. The RF PCB is being saved till later, as its a single sided PCB and easy to trace without removing components. My own method is to use a desoldering gun.
+
 ##### Transistors
+
+Only a few BJT 2N3904/6 transistors. 3 lead devices in through hole package. Un-solderer with a desoldering gun.
+
 ##### ICS
+
+The final parts to remove are all of the IC's. From the typical 16 pin DIP to 40 pin DIP packages. A double sided board makes this a bit more difficult. A desoldering gun can remove a good amount in a first pass. The 2nd pass is to use a hot air soldering device. This softens the rest of the solder and makes removal much easier. The difficulty is pulling off the device while keeping the solder in its fluid state. A plastic tool would be idea, but would melt. Plastic is ideal to pry it off since it won't damage the board. Since this will not work, a small metal flat blade screw driver is used carefully. Best method is two, one from each end and equal pressure. This means using the hot air soldering gun with a jig to hold it. With all this the IC's can be removed and saved from the PCB with minimal damage to both.
 
 [Go Back to Main Page](Home)
