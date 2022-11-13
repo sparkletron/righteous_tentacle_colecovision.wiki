@@ -40,14 +40,21 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 
 <img src="pics/tear_down/IMG_20220904_121802770.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20220904_121731437.jpg" width="33%" height="33%">
+<img src="pics/tear_down/IMG_20221107_183357780_HDR.jpg" width="33%" height="33%">
+<img src="pics/tear_down/IMG_20221107_183357780_HDR.jpg" width="33%" height="33%">
+<img src="pics/tear_down/IMG_20221107_183403226_HDR.jpg" width="33%" height="33%">
 
 #### Component Removal
 
 ##### Mechanical
 
+<img src="pics/tear_down/IMG_20221107_182516151_HDR.jpg" width="33%" height="33%">
+
 Few components are mechanical. These consist of a power switch, reset switch, cartridge port, 2 DB9 Joystick ports, and 4 wire power connector. Power switch is un-soldered by removing its 6 electrical connections and its two tabs. Reset switch is 4 electrical connections, though its plastic so care is needed. The cartridge port is riveted to the PCB. A 3/8th inch drill bit is need to drill the rivets out from the PCB side. Be careful to not damage the board. The solder connections on the bottom can be un-soldered, or a heat gun can be use. Be mindful of the plastic. DB9 Joystick ports are just 9 pin connectors. They can be un-soldered using solder wick and an iron. The wires of the 4 wire power connector are removed using solder wick as well.
 
 ##### Capacitors
+
+<img src="pics/tear_down/IMG_20221107_183416290_HDR.jpg" width="33%" height="33%">
 
 Most capacitors are a ceramic type. Very few are electrolytic. All of these can be un-soldered any way you see fit since they are all radial type 2 terminal device. Used a desoldering gun.
 
@@ -64,6 +71,8 @@ Most inductors are a dipped package type. They are un-soldered with any tools. T
 Only a few BJT 2N3904/6 transistors. 3 lead devices in through hole package. Un-solderer with a desoldering gun.
 
 ##### ICS
+
+<img class="rotate_image" src="pics/tear_down/IMG_20221107_183524079_HDR.jpg" width="33%" height="33%">
 
 The final parts to remove are all of the IC's. From the typical 16 pin DIP to 40 pin DIP packages. A double sided board makes this a bit more difficult. A desoldering gun can remove a good amount in a first pass. The 2nd pass is to use a hot air soldering device. This softens the rest of the solder and makes removal much easier. The difficulty is pulling off the device while keeping the solder in its fluid state. A plastic tool would be idea, but would melt. Plastic is ideal to pry it off since it won't damage the board. Since this will not work, a small metal flat blade screw driver is used carefully. Best method is two, one from each end and equal pressure. This means using the hot air soldering gun with a jig to hold it. With all this the IC's can be removed and saved from the PCB with minimal damage to both.
 
