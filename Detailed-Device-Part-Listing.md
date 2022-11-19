@@ -2,15 +2,20 @@
 
 All parts listed were removed from the Colecovision main board. RF board will be a separate table.
 
-| Designator | Type | Marked Value | Tested Value |
-|------------|------|--------------|--------------|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Designation | Type | Package | Marked/Original Value | Tested/Actual Value |
+|-------------|------|---------|-----------------------|---------------------|
+| U17, U10, U14, U12, U15, U13, U11, U16 | IC Memory, Dynamic RAM 16K 1-Bit | DIP-16 | MN4116-15 | MN4516-15 |
+| U9 | IC Video Display Processor | DIP-40 | TMS9928AN | TMS9928AN |
+| U2 | IC, Masked ROM Size??? Speed 50 NS | DIP-24 | MK36A16N-5 | MK36A16N-5 |
+| U3, U4 | IC RAM, 250 NS 1024x4bit (512 byte) | DIP-18 | MM2114N-25 | MM2114N-25 |
+| U1 | IC Z80 CPU | DIP-40 | Z8400A | Z84C0008PEG |
+| U20 | IC Sound Generator | DIP-16 | SN76489AN | SN76489AN |
+| U23 | IC Analog Switch | DIP-16 | HEF4066BP | HEF4066BP |
+| U6, U5 | IC 3 line to 8 line decoder | DIP-16 | SN74LS138N | SN74S138N |
+| U8 | IC Dual D Flip Flop | DIP-14 | 74LS74AN | 74LS74AN |
+| U22 | IC Hex Inverting Gates | DIP-14 | 74LS04N | 74LS04N |
+| U7 | IC Hex inverters with open-collector outputs | DIP-14 | 74LS05N | 74LS05N |
+| U24 | IC Quad 2-input NAND gate | DIP-14 | DM74LS00N | DM74LS00N |
+| U18, U19 | IC octal buffers and line drivers with 3 state outputs | DIP-20 | 74LS541N | 74LS541N |
+|  |  |  |  |  |
 
