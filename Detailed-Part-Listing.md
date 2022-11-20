@@ -496,9 +496,7 @@ LCR Meter values @ 1khz:
 <td>Variable Coil</td>
 <td>Tin can</td>
 <td>73279 I261 (M41 SUMIDA)</td>
-<td>
-
-</td>
+<td>Searched this device, couldn't find a data sheet but it seems coilcraft is identical. Schematic shows a 82 for a cap(pf?) and then 8 to 16 uH adjustment range. Best I can find is a coilcraft 7M3-123 . Should measure Q and other parameters and see whats going on.</td>
 </tr>
 <tr>
 <td>RF_SW1</td>
