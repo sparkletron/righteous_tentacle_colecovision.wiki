@@ -1,4 +1,4 @@
-All parts listed were removed from the Colecovision main board. RF board will be a separate table.
+All parts listed were removed from the Colecovision two PCB boards. Main board is the first list, RF board is the second.
 
 ## MAIN BOARD
 
