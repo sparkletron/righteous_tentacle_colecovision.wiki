@@ -338,7 +338,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Check, verified to 820R BUT value does not match F1 or H2 version boards, they use 620R</td>
 </tr>
 <tr>
-<td>R67,R65,R62</td>
+<td>R67, R65, R62</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>R,V,B Gold 270R 5%</td>
