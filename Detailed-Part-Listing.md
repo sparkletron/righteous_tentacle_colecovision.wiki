@@ -474,31 +474,232 @@ LCR Meter values @ 1khz:
 
 ## RF BOARD
 
-| Designation | Type | Package | Marked/Original Value | Tested/Update Value |
-|-------------|------|---------|-----------------------|---------------------|
-| RF_U1 | IC RF modulator | DIP-18 | LM1889N | LM1889N |
-| RF_VL1 | Variable Coil | Tin can | 73279 I261 (M41 SUMIDA) |  |
-| RF_SW1 | SPDT Switch | 3 pin through hole | No markings SPDT switch |  |
-| RF_J1 | RCA Jack | Through hole | RCA Jack for RF out |  |
-| RF_C13 | Electrolytic Polarized Capactior | 2 pin radial | 10uF 16V | 10uF 16V |
-| RF_C1 | Ceramic Disc Capacitor, green | 2 pin disc | 102 (1000 pF) |  |
-| RF_C2, RF_C3, RF_C8 | Ceramic Disc Capacitor, green | 2 pin disc | V103J (10000 pF) |  |
-| RF_C4, RF_C6, RF_C7 | Ceramic Disc Capacitor, green | 2 pin disc | 47J (47 pF) |  |
-| RF_C6, RF_C9 | Ceramic Disc Capacitor, green | 2 pin disc | 82J (82 pF) |  |
-| RF_C11 | Ceramic Disc Capacitor, green | 2 pin disc | 271J (270 pF) |  |
-| RF_C10 | Ceramic Disc Capacitor, green | 2 pin disc | 10 (10 pF) |  |
-| RF_C12 | Ceramic Disc Capacitor, green | 2 pin disc | 20J (20 pF) Tan |  |
-| RF_L1 | open wound coil | 2 pin axle |  |  |
-| RF_L2 | open wound coil | 2 pin axle |  |  |
-| RF_L3 | open wound coil | 2 pin axle |  |  |
-| RF_D1 | Diode | 2 pin axle | 1N753 ITT |  |
-| RF_D2 | Diode | 2 pin axle | BB 329A ITT |  |
-| RF_R2, RF_R3, RF_R4 | Carbon 1/4 watt resistor | 2 pin axle | Br,Bl,R gold 1k 5% |  |
-| RF_R1, RF_R10 | Carbon 1/4 watt resistor | 2 pin axle | O,W,O gold 39k 5% |  |
-| RF_R5, RF_R6 | Carbon 1/4 watt resistor | 2 pin axle | R,Y,Br gold 240R 5% |  |
-| RF_R11 | Carbon 1/4 watt resistor | 2 pin axle | Y,V,R gold 4.7k 5% |  |
-| RF_R12 | Carbon 1/4 watt resistor | 2 pin axle | B,GRN,O gold 15k 5% |  |
-| RF_R9 | Carbon 1/4 watt resistor | 2 pin axle | GRY,R,R gold 8.2k 5% |  |
-| RF_R8 | Carbon 1/4 watt resistor | 2 pin axle | GRY,R,B gold 82k 5% |  |
-| RF_R7 | Carbon 1/4 watt resistor | 2 pin axle | Y,V,B gold gold 47k 5% |  |
+<table>
+<tr>
+<th>Designation</th>
+<th>Type</th>
+<th>Package</th>
+<th>Marked/Original Value</th>
+<th>Tested/Update Value</th>
+</tr>
+<tr>
+<td>RF_U1</td>
+<td>IC RF modulator</td>
+<td>DIP-18</td>
+<td>LM1889N</td>
+<td>LM1889N</td>
+</tr>
+<tr>
+<td>RF_VL1</td>
+<td>Variable Coil</td>
+<td>Tin can</td>
+<td>73279 I261 (M41 SUMIDA)</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>RF_SW1</td>
+<td>SPDT Switch</td>
+<td>3 pin through hole</td>
+<td>No markings SPDT switch</td>
+<td>No markings SPDT switch</td>
+</tr>
+<tr>
+<td>RF_J1</td>
+<td>RCA Jack</td>
+<td>Through hole</td>
+<td>RCA Jack for RF out</td>
+<td>RCA Jack for RF out</td>
+</tr>
+<tr>
+<td>RF_C13</td>
+<td>Electrolytic Polarized Capactior</td>
+<td>2 pin radial</td>
+<td>10uF 16V</td>
+<td>10uF 16V</td>
+</tr>
+<tr>
+<td>RF_C1</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>102 (1000 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C2, RF_C3, RF_C8</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>V103J (10000 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C4, RF_C6, RF_C7</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>47J (47 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C6, RF_C9</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>82J (82 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C11</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>271J (270 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C10</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>10 (10 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C12</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>20J (20 pF) Tan</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_L1</td>
+<td>open wound coil</td>
+<td>2 pin axle</td>
+<td>
+
+6 turn wound air coil (gold)
+
+Calculation: 0.04 uH
+</td>
+<td>
+
+Measures 1.4 uH (betting this is just the leads causing issues, to small to insert directly).
+
+0\.15 inch inside diameter (1/8 th diameter tube used?)
+
+0\.031 inch wire thickness (20 AWG)
+
+Online calculator approximates 0.04 uH to be 5 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+</td>
+</tr>
+<tr>
+<td>RF_L2</td>
+<td>open wound coil</td>
+<td>2 pin axle</td>
+<td>
+
+15 turn wound air coil (green)
+
+Coleco adam schematic says 0.7 uH
+</td>
+<td>
+
+Measures 1.4 uH (betting this is just the leads causing issues, to small to insert directly).
+
+0\.15 inch inside diameter (1/8 th diameter tube used?)
+
+0\.031 inch wire thickness (20 AWG)
+
+Online calculator approximates 0.7 uH to be 13 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted.
+</td>
+</tr>
+<tr>
+<td>RF_L3</td>
+<td>open wound coil</td>
+<td>2 pin axle</td>
+<td>
+
+4 turn wound air coil (red)
+
+Calculation: 0.01 uH
+</td>
+<td>
+
+Measures 1.5 uH (betting this is just the leads causing issues, to small to insert directly).
+
+0\.15 inch inside diameter (1/8 th diameter tube used?)
+
+0\.031 inch wire thickness (20 AWG)
+
+Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+</td>
+</tr>
+<tr>
+<td>RF_D1</td>
+<td>Zener Diode</td>
+<td>2 pin axle</td>
+<td>1N753 ITT</td>
+<td>6.2V 500 mW zener diode</td>
+</tr>
+<tr>
+<td>RF_D2</td>
+<td>Diode DO-35</td>
+<td>2 pin axle</td>
+<td>BB 329A ITT</td>
+<td>Variable Capacitance Tuner Diode</td>
+</tr>
+<tr>
+<td>RF_R2, RF_R3, RF_R4</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Br,Bl,R gold 1k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R1, RF_R10</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>O,W,O gold 39k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R5, RF_R6</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,Y,Br gold 240R 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R11</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,R gold 4.7k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R12</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRN,O gold 15k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R9</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,R gold 8.2k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R8</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,B gold 82R 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R7</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,B gold gold 47R 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+</table>
 
