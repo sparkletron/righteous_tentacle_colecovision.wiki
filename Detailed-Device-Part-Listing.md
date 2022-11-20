@@ -2,32 +2,235 @@
 
 All parts listed were removed from the Colecovision main board. RF board will be a separate table.
 
-| Designation | Type | Package | Marked/Original Value | Tested/Actual Value |
-|-------------|------|---------|-----------------------|---------------------|
-| U17, U10, U14, U12, U15, U13, U11, U16 | IC Memory, Dynamic RAM 16K 1-Bit | DIP-16 | MN4116-15 | MN4516-15 |
-| U9 | IC Video Display Processor | DIP-40 | TMS9928AN | TMS9928AN |
-| U2 | IC, Masked ROM Size??? Speed 50 NS | DIP-24 | MK36A16N-5 | MK36A16N-5 |
-| U3, U4 | IC RAM, 250 NS 1024x4bit (512 byte) | DIP-18 | MM2114N-25 | MM2114N-25 |
-| U1 | IC Z80 CPU | DIP-40 | Z8400A | Z84C0008PEG |
-| U20 | IC Sound Generator | DIP-16 | SN76489AN | SN76489AN |
-| U23 | IC Analog Switch | DIP-16 | HEF4066BP | HEF4066BP |
-| U6, U5 | IC 3 line to 8 line decoder | DIP-16 | SN74LS138N | SN74S138N |
-| U8 | IC Dual D Flip Flop | DIP-14 | 74LS74AN | 74LS74AN |
-| U22 | IC Hex Inverting Gates | DIP-14 | 74LS04N | 74LS04N |
-| U7 | IC Hex inverters with open-collector outputs | DIP-14 | 74LS05N | 74LS05N |
-| U24 | IC Quad 2-input NAND gate | DIP-14 | DM74LS00N | DM74LS00N |
-| U18, U19 | IC octal buffers and line drivers with 3 state outputs | DIP-20 | 74LS541N | 74LS541N |
-| C12, C10, C19, C46, C48, C47, C50, C49, C51, C8, C2, C17, C9, C7, C11, C13, C5, C100, C66, C67, C88, C26, C44, C30, C27, C24, C21, C22, C28, C31, C45, C32, C37, C40, C43, C42, C41, C89 | Ceramic Disc Capacitor, Green | 2 Pin Disc | X104Z, 100,000pF (100nF) | X104Z, Measured between 80nF to 100nF |
-| C1, C61, C99, C65, C98, C57, C78 | Ceramic Disc Capacitor, Green | 2 Pin Disc | V103J, 10,000pF (10nF) | V103J, Measured between 10nF to 10nF |
-| C69, C60, C101, C103 | Ceramic Disc Capacitor, Green | 2 Pin Disc | X473M, 47,000pF (47nF) | X473M, Measured between 45nF to 48nF. |
-| C102, C104 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 101J, 100pF | 101J, Measured 97.8pF |
-| C63, C62 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 471, 470pF | 471, broken when removed. |
-| C64 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 121, 120pF | 121, broken when removed. |
-| C4 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 68, 68pF | 68, Measured 69.0pF |
-| C70 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 68J, 68pF | 68J, Measured 68.8pF |
-| C90 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 47J, 47pF | 47J, Measured 48.9pF |
-| C91 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 151J, 150pF | 151J, Measured 154.7pF |
-| C92 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 82J, 82pF | 82J, Measured 82.7pF |
-| C3, C16, C68, C87, C34, C36 | Electrolytic Radial Capacitor, Pink, Polarized. | 2 Pin Radial | 10uF, 16v | 10uF, 16v Measured between 10uF to 10.9 uF |
-| C106 | Tantalum Capacitor | 2 Pin Disc | 10, 10uF | 10, Measured 10.1uF |
+<table>
+<tr>
+<th>Designation</th>
+<th>Type</th>
+<th>Package</th>
+<th>Marked/Original Value</th>
+<th>Tested/Actual Value</th>
+</tr>
+<tr>
+<td>U17, U10, U14, U12, U15, U13, U11, U16</td>
+<td>IC Memory, Dynamic RAM 16K 1-Bit</td>
+<td>DIP-16</td>
+<td>MN4116-15</td>
+<td>MN4516-15</td>
+</tr>
+<tr>
+<td>U9</td>
+<td>IC Video Display Processor</td>
+<td>DIP-40</td>
+<td>TMS9928AN</td>
+<td>TMS9928AN</td>
+</tr>
+<tr>
+<td>U2</td>
+<td>IC, Masked ROM Size??? Speed 50 NS</td>
+<td>DIP-24</td>
+<td>MK36A16N-5</td>
+<td>MK36A16N-5</td>
+</tr>
+<tr>
+<td>U3, U4</td>
+<td>IC RAM, 250 NS 1024x4bit (512 byte)</td>
+<td>DIP-18</td>
+<td>MM2114N-25</td>
+<td>MM2114N-25</td>
+</tr>
+<tr>
+<td>U1</td>
+<td>IC Z80 CPU</td>
+<td>DIP-40</td>
+<td>Z8400A</td>
+<td>Z84C0008PEG</td>
+</tr>
+<tr>
+<td>U20</td>
+<td>IC Sound Generator</td>
+<td>DIP-16</td>
+<td>SN76489AN</td>
+<td>SN76489AN</td>
+</tr>
+<tr>
+<td>U23</td>
+<td>IC Analog Switch</td>
+<td>DIP-16</td>
+<td>HEF4066BP</td>
+<td>HEF4066BP</td>
+</tr>
+<tr>
+<td>U6, U5</td>
+<td>IC 3 line to 8 line decoder</td>
+<td>DIP-16</td>
+<td>SN74LS138N</td>
+<td>SN74S138N</td>
+</tr>
+<tr>
+<td>U8</td>
+<td>IC Dual D Flip Flop</td>
+<td>DIP-14</td>
+<td>74LS74AN</td>
+<td>74LS74AN</td>
+</tr>
+<tr>
+<td>U22</td>
+<td>IC Hex Inverting Gates</td>
+<td>DIP-14</td>
+<td>74LS04N</td>
+<td>74LS04N</td>
+</tr>
+<tr>
+<td>U7</td>
+<td>IC Hex inverters with open-collector outputs</td>
+<td>DIP-14</td>
+<td>74LS05N</td>
+<td>74LS05N</td>
+</tr>
+<tr>
+<td>U24</td>
+<td>IC Quad 2-input NAND gate</td>
+<td>DIP-14</td>
+<td>DM74LS00N</td>
+<td>DM74LS00N</td>
+</tr>
+<tr>
+<td>U18, U19</td>
+<td>IC octal buffers and line drivers with 3 state outputs</td>
+<td>DIP-20</td>
+<td>74LS541N</td>
+<td>74LS541N</td>
+</tr>
+<tr>
+<td>
+
+C12, C10, C19, C46, C48, C47, C50, C49, C51, C8, C2, C17, C9, C7, C11, C13, C5, C100, C66, C67, C88, C26, C44, C30, C27, C24, C21, C22, C28, C31, C45, C32, C37, C40, C43, C42, C41, C89
+
+Note: C66, C67 is this type of cap even though it shows a polarized type.
+</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>X104Z, 100,000pF (100nF)</td>
+<td>X104Z, Measured between 80nF to 100nF</td>
+</tr>
+<tr>
+<td>C1, C61, C99, C65, C98, C57, C78</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>V103J, 10,000pF (10nF)</td>
+<td>V103J, Measured between 10nF to 10nF</td>
+</tr>
+<tr>
+<td>C69, C60, C101, C103</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>X473M, 47,000pF (47nF)</td>
+<td>X473M, Measured between 45nF to 48nF.</td>
+</tr>
+<tr>
+<td>C102, C104</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>101J, 100pF</td>
+<td>101J, Measured 97.8pF</td>
+</tr>
+<tr>
+<td>C63, C62</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>471, 470pF</td>
+<td>471, broken when removed.</td>
+</tr>
+<tr>
+<td>C64</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>121, 120pF</td>
+<td>121, broken when removed.</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>68, 68pF</td>
+<td>68, Measured 69.0pF</td>
+</tr>
+<tr>
+<td>C70</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>68J, 68pF</td>
+<td>68J, Measured 68.8pF</td>
+</tr>
+<tr>
+<td>C90</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>47J, 47pF</td>
+<td>47J, Measured 48.9pF</td>
+</tr>
+<tr>
+<td>C91</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>151J, 150pF</td>
+<td>151J, Measured 154.7pF</td>
+</tr>
+<tr>
+<td>C92</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>82J, 82pF</td>
+<td>82J, Measured 82.7pF</td>
+</tr>
+<tr>
+<td>C3, C16, C68, C87, C34, C36</td>
+<td>Electrolytic Radial Capacitor, Pink, Polarized.</td>
+<td>2 Pin Radial</td>
+<td>10uF, 16v</td>
+<td>10uF, 16v Measured between 10uF to 10.9 uF</td>
+</tr>
+<tr>
+<td>C106</td>
+<td>Tantalum Capacitor</td>
+<td>2 Pin Disc</td>
+<td>10, 10uF</td>
+<td>10, Measured 10.1uF</td>
+</tr>
+<tr>
+<td>R14, R12, R37, R16, R34, R10, R35, R17, R8</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 Pin Axle</td>
+<td>O,O,R Gold, 3.3k 5% </td>
+<td>Checked, verified to be 3.3k</td>
+</tr>
+<tr>
+<td>R70, R72, R49, R43</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin Axle</td>
+<td>B,BL,O Gold, 10k 5%</td>
+<td>Check, verified to be 10k</td>
+</tr>
+<tr>
+<td>R55, R20, R18, R76, R19</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,G,R Gold, 1.5k 5%</td>
+<td>Check, verified to be 1.5k</td>
+</tr>
+<tr>
+<td>R27, R24</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,BL,Y Gold, 100k 5%</td>
+<td>Check, verified to be 100k</td>
+</tr>
+<tr>
+<td>R64, R61, R39, R78</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,BL,R Gold, 1k 5%</td>
+<td>Check, verified to be 1k</td>
+</tr>
+</table>
 
