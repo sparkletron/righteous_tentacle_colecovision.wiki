@@ -46,7 +46,7 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 <div class="RF section">
 <a href="https://yesterware.blogspot.com/2020/04/colecovision-rgb-mod.html">
   <img src="pics/outside_sources/Coleco_clean_mobo_TMS_circled.jpg" width="33%" height="33%"></a>
-  <p align=center>Credit to blogger samson7point1 for the image.
+  <p>Credit to blogger samson7point1 for the image.
 </div>
 #### Component Removal
 
