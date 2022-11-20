@@ -476,6 +476,7 @@ LCR Meter values @ 1khz:
 
 | Designation | Type | Package | Marked/Original Value | Tested/Update Value |
 |-------------|------|---------|-----------------------|---------------------|
+| RF_U1 | IC RF modulator | DIP-18 | LM1889N | LM1889N |
 | RF_VL1 | Variable Coil | Tin can | 73279 I261 (M41 SUMIDA) |  |
 | RF_SW1 | SPDT Switch | 3 pin through hole | No markings SPDT switch |  |
 | RF_J1 | RCA Jack | Through hole | RCA Jack for RF out |  |
