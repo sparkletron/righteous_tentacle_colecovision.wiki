@@ -705,3 +705,4 @@ Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be cl
 </tr>
 </table>
 
+[Go Back to Main Page](Home)
