@@ -17,6 +17,6 @@ All parts listed were removed from the Colecovision main board. RF board will be
 | U7 | IC Hex inverters with open-collector outputs | DIP-14 | 74LS05N | 74LS05N |
 | U24 | IC Quad 2-input NAND gate | DIP-14 | DM74LS00N | DM74LS00N |
 | U18, U19 | IC octal buffers and line drivers with 3 state outputs | DIP-20 | 74LS541N | 74LS541N |
-| C12, C10, C19, C46, C48, C47, C50, C49, C51, C8, C2, C17, C9, C7, C11, C13, C5, C100, C66, C67, C88, C26, C44, C30, C27, C24, C21, C22, C28, C31, C45, C32, C37, C40, C43, C42, C41, C89 | Ceramic Capacitor, Green, | 2 Pin Disc | X104Z, 100,000 pF (100nF) | X104Z, Measured between 80 nF to 100nF |
+| C12, C10, C19, C46, C48, C47, C50, C49, C51, C8, C2, C17, C9, C7, C11, C13, C5, C100, C66, C67, C88, C26, C44, C30, C27, C24, C21, C22, C28, C31, C45, C32, C37, C40, C43, C42, C41, C89 | Ceramic Capacitor, Green | 2 Pin Disc | X104Z, 100,000 pF (100nF) | X104Z, Measured between 80 nF to 100nF |
 |  |  |  |  |  |
 
