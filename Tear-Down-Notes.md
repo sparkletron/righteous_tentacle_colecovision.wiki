@@ -53,6 +53,7 @@ There are plenty of images of Colecovision boards on the net, and I had taken pl
   <img src="pics/outside_sources/Coleco_clean_mobo_TMS_circled.jpg" width="33%" height="33%"></a>
   <p>Credit to blogger samson7point1 for the image.
 </div>
+
 #### Component Removal
 
 ##### Mechanical
