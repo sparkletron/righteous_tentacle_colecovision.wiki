@@ -1,5 +1,7 @@
 All parts listed were removed from the Colecovision main board. RF board will be a separate table.
 
+## MAIN BOARD
+
 <table>
 <tr>
 <th>Designation</th>
@@ -469,4 +471,33 @@ LCR Meter values @ 1khz:
 <td>custom part</td>
 </tr>
 </table>
+
+## RF BOARD
+
+| Designation | Type | Package | Marked/Original Value | Tested/Update Value |
+|-------------|------|---------|-----------------------|---------------------|
+| RF_VL1 | Variable Coil | Tin can | 73279 I261 (M41 SUMIDA) |  |
+| RF_SW1 | SPDT Switch | 3 pin through hole | No markings SPDT switch |  |
+| RF_J1 | RCA Jack | Through hole | RCA Jack for RF out |  |
+| RF_C13 | Electrolytic Polarized Capactior | 2 pin radial | 10uF 16V | 10uF 16V |
+| RF_C1 | Ceramic Disc Capacitor, green | 2 pin disc | 102 (1000 pF) |  |
+| RF_C2, RF_C3, RF_C8 | Ceramic Disc Capacitor, green | 2 pin disc | V103J (10000 pF) |  |
+| RF_C4, RF_C6, RF_C7 | Ceramic Disc Capacitor, green | 2 pin disc | 47J (47 pF) |  |
+| RF_C6, RF_C9 | Ceramic Disc Capacitor, green | 2 pin disc | 82J (82 pF) |  |
+| RF_C11 | Ceramic Disc Capacitor, green | 2 pin disc | 271J (270 pF) |  |
+| RF_C10 | Ceramic Disc Capacitor, green | 2 pin disc | 10 (10 pF) |  |
+| RF_C12 | Ceramic Disc Capacitor, green | 2 pin disc | 20J (20 pF) Tan |  |
+| RF_L1 | open wound coil | 2 pin axle |  |  |
+| RF_L2 | open wound coil | 2 pin axle |  |  |
+| RF_L3 | open wound coil | 2 pin axle |  |  |
+| RF_D1 | Diode | 2 pin axle | 1N753 ITT |  |
+| RF_D2 | Diode | 2 pin axle | BB 329A ITT |  |
+| RF_R2, RF_R3, RF_R4 | Carbon 1/4 watt resistor | 2 pin axle | Br,Bl,R gold 1k 5% |  |
+| RF_R1, RF_R10 | Carbon 1/4 watt resistor | 2 pin axle | O,W,O gold 39k 5% |  |
+| RF_R5, RF_R6 | Carbon 1/4 watt resistor | 2 pin axle | R,Y,Br gold 240R 5% |  |
+| RF_R11 | Carbon 1/4 watt resistor | 2 pin axle | Y,V,R gold 4.7k 5% |  |
+| RF_R12 | Carbon 1/4 watt resistor | 2 pin axle | B,GRN,O gold 15k 5% |  |
+| RF_R9 | Carbon 1/4 watt resistor | 2 pin axle | GRY,R,R gold 8.2k 5% |  |
+| RF_R8 | Carbon 1/4 watt resistor | 2 pin axle | GRY,R,B gold 82k 5% |  |
+| RF_R7 | Carbon 1/4 watt resistor | 2 pin axle | Y,V,B gold gold 47k 5% |  |
 
