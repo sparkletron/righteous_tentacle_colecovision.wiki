@@ -264,7 +264,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>R48</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
-<td>Y,V,Y  Gold 470k 5 %</td>
+<td>Y,V,Y Gold 470k 5 %</td>
 <td>Check, verified to be 470k</td>
 </tr>
 <tr>
@@ -314,7 +314,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRY,B Gold 180R 5%</td>
-<td>Check, verfied to be 180R</td>
+<td>Check, verified to be 180R</td>
 </tr>
 <tr>
 <td>R13</td>
@@ -322,6 +322,27 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,B,R Gold 1.1k 5%</td>
 <td>Check, verified to be 1.1k</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,B Gold 820R 5%</td>
+<td>Check, verified to 820R BUT value does not match F1 or H2 version boards, They use 330R</td>
+</tr>
+<tr>
+<td>R6</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,B Gold 820R 5%</td>
+<td>Check, verified to 820R BUT value does not match F1 or H2 version boards, they use 620R</td>
+</tr>
+<tr>
+<td>R67,R65,R62</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,V,B Gold 270R 5%</td>
+<td>Check, verified to be 270R</td>
 </tr>
 </table>
 
