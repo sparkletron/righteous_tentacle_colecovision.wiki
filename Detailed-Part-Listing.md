@@ -254,7 +254,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Check verified to be 270R</td>
 </tr>
 <tr>
-<td>R25,R79,R21,R1</td>
+<td>R25, R79, R21, R1</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRN,R Gold, 1.5k 5%</td>
