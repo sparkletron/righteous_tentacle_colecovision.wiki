@@ -1,4 +1,4 @@
-\[\[\__TOC_\_\]\]
+\[\[_\__TOC\_\]\]
 
 All parts listed were removed from the Colecovision two PCB boards. Main board is the first list, RF board is the second.
 
