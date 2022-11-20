@@ -640,7 +640,7 @@ Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be cl
 </tr>
 <tr>
 <td>RF_D2</td>
-<td>Diode DO-35</td>
+<td>Variable Capacitance Diode DO-35</td>
 <td>2 pin axle</td>
 <td>BB 329A ITT</td>
 <td>Variable Capacitance Tuner Diode</td>
