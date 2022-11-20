@@ -43,7 +43,10 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 <img src="pics/tear_down/IMG_20221107_183357780_HDR.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20221107_183357780_HDR.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20221107_183403226_HDR.jpg" width="33%" height="33%">
-
+<a href="https://yesterware.blogspot.com/2020/04/colecovision-rgb-mod.html">
+  <img src="pics/outside_sources/Coleco_clean_mobo_TMS_circled.jpb" width="33%" height="33%">
+  <div class="caption">This image is from an outside source, I forgot to take during tear down. Credit to blogger samson7point1 for the image. Link to site embedded in image as a link, and in the file itself.</div>
+</a>
 #### Component Removal
 
 ##### Mechanical
