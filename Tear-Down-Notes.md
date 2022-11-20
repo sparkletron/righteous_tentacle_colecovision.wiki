@@ -44,6 +44,7 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 <img src="pics/tear_down/IMG_20221107_183357780_HDR.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20221107_183357780_HDR.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20221107_183403226_HDR.jpg" width="33%" height="33%">
+<img src="pics/tear_down/PXL_20221120_143833735.jpg" width="33%" height="33%">
 
 #### Web sourced image
 
