@@ -46,6 +46,7 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 <img src="pics/tear_down/IMG_20221107_183403226_HDR.jpg" width="33%" height="33%">
 
 #### Web sourced image
+
 The original methods for this project did not include the level of documentation I am putting together. Due to this some images were not taken that should of been. I was able to source an image of a similar board to the tear down one (version F vs F1). A blogger by the name samson7point1 put together a lovely project log about his RGB mod (https://yesterware.blogspot.com/2020/04/colecovision-rgb-mod.html). The image below is his image, it is copied here for reference, and the original URL embedded into it.
 
 <img src="pics/outside_sources/Coleco_clean_mobo_TMS_circled.jpg" width="33%" height="33%">
