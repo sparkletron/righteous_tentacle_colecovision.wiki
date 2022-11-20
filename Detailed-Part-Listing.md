@@ -344,5 +344,134 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>R,V,B Gold 270R 5%</td>
 <td>Check, verified to be 270R</td>
 </tr>
+<tr>
+<td>U25</td>
+<td>Thick Film Resistor Network</td>
+<td>SIP 8 pin</td>
+<td>22K k27</td>
+<td>
+
+Check and lookup, this is a 22k common pin resistor network.
+</td>
+</tr>
+<tr>
+<td>U26</td>
+<td>Thick Film Resistor Network</td>
+<td>SIP 8 pin</td>
+<td>IAM 2237</td>
+<td>Check and lookup, this is a 22k common pin resistor network. No idea why one is a IAM part and the other isn't. The H2 board has the same two different parts of same value. Maybe tolerance? Wattage?</td>
+</tr>
+<tr>
+<td>Q2, Q3, Q6</td>
+<td>BJT Transistor</td>
+<td>3 pin TO-92</td>
+<td>2N3906 PNP</td>
+<td>Checked</td>
+</tr>
+<tr>
+<td>Q5, Q4</td>
+<td>BJT Transistor</td>
+<td>3 pin TO-92</td>
+<td>2N3904 NPN</td>
+<td>Checked</td>
+</tr>
+<tr>
+<td>CR1, CR2</td>
+<td>Small Signal Diode</td>
+<td>2 pin axle</td>
+<td>1N914 type</td>
+<td>Typical small signal diode. Checked, 1N914 is fine.</td>
+</tr>
+<tr>
+<td>L17, L15, L9</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>Y,R,BL 42 uH</td>
+<td>Check, verified to be 42uH @ 1khz</td>
+</tr>
+<tr>
+<td>L2, L3, L4, L10</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>B,BL,BL 10uH</td>
+<td>Check, verified to be 10uH @ 1khz</td>
+</tr>
+<tr>
+<td>L8, L7</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>B,R,B, 120uH</td>
+<td>Check, verified to be 120 uH</td>
+</tr>
+<tr>
+<td>L14</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>R,V,Y 270,000 uH</td>
+<td>Check, could not verify marked value. 270H seems insane, but the color code is correct and all other inductors check out fine. From online sources 2.7 uH seems to be the value. The measured value, after checking with two LCR meters is 2.7uH. The color code is odd for sure. Final value: 2.7uH</td>
+</tr>
+<tr>
+<td>L5, L6</td>
+<td>Plastic Core Wire wound inductor</td>
+<td>2 pin axle</td>
+<td>No markings</td>
+<td>
+
+LCR Meter values @ 1khz:
+
+1: 11.3 uH
+
+2: 11.9 uH
+</td>
+</tr>
+<tr>
+<td>J5, J6</td>
+<td>DB9</td>
+<td>Right angle Through hole</td>
+<td>DB9</td>
+<td>DB9</td>
+</tr>
+<tr>
+<td>J4</td>
+<td>Solid ribbon cable</td>
+<td>8 pin through hole SIP</td>
+<td>Custom part, metal wires encased in plastic SIP</td>
+<td>Custom part, metal wires encased in plastic SIP</td>
+</tr>
+<tr>
+<td>J1</td>
+<td>Edge Connector</td>
+<td>30 pin DIP</td>
+<td>AMP 532634-1 8227</td>
+<td>AMP 532634-1 8227</td>
+</tr>
+<tr>
+<td>Y1</td>
+<td>Crystal</td>
+<td>2 pin radial</td>
+<td>15.9090 Mhz</td>
+<td>15.9090 Mhz</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>Momentary Switch</td>
+<td>2 pin radial</td>
+<td>no markings, plastic with plunger</td>
+<td>no markings, plastic with plunger</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>DPDT Switch</td>
+<td>6 pin through hole</td>
+<td>uio, 4 Amp 125VAC, .5 amp 125VDC, 1.5 Amp 250VAC</td>
+<td>uio, 4 Amp 125VAC, .5 amp 125VDC, 1.5 Amp 250VAC</td>
+</tr>
+<tr>
+<td>N/A</td>
+<td>Power Connector</td>
+<td>4 pin through hole</td>
+<td>custom part</td>
+<td>custom part</td>
+</tr>
 </table>
 
