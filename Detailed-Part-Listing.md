@@ -1,5 +1,3 @@
-:yin_yang:
-
 All parts listed were removed from the Colecovision main board. RF board will be a separate table.
 
 <table>
@@ -349,10 +347,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Thick Film Resistor Network</td>
 <td>SIP 8 pin</td>
 <td>22K k27</td>
-<td>
-
-Check and lookup, this is a 22k common pin resistor network.
-</td>
+<td>Check and lookup, this is a 22k common pin resistor network.</td>
 </tr>
 <tr>
 <td>U26</td>
