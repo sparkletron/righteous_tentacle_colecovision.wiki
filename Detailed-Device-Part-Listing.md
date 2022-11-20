@@ -27,4 +27,5 @@ All parts listed were removed from the Colecovision main board. RF board will be
 | C70 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 68J, 68pF | 68J |
 | C90 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 47J, 47pF | 47J |
 | C91 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 151J, 150pF | 151J |
+| C92 | Ceramic Disc Capacitor, Green | 2 Pin Disc | 12J, 12pF | 12J |
 
