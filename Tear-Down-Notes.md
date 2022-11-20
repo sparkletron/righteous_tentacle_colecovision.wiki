@@ -76,7 +76,7 @@ Only a few BJT 2N3904/6 transistors. 3 lead devices in through hole package. Un-
 <img src="pics/tear_down/IMG_20221107_183524079_HDR.jpg" width="33%" height="33%">
 <img src="pics/tear_down/IMG_20221107_183543271_HDR.jpg" width="33%" height="33%">
 
-** Images above contain lists of parts that isn't checked, and has mistakes. See detailed part listing for corrected version.
+** Images above contain lists of parts that has mistakes. See detailed part listing for corrected version.
 
 The final parts to remove are all of the IC's. From the typical 16 pin DIP to 40 pin DIP packages. A double sided board makes this a bit more difficult. A desoldering gun can remove a good amount in a first pass. The 2nd pass is to use a hot air soldering device. This softens the rest of the solder and makes removal much easier. The difficulty is pulling off the device while keeping the solder in its fluid state. A plastic tool would be idea, but would melt. Plastic is ideal to pry it off since it won't damage the board. Since this will not work, a small metal flat blade screw driver is used carefully. Best method is two, one from each end and equal pressure. This means using the hot air soldering gun with a jig to hold it. With all this the IC's can be removed and saved from the PCB with minimal damage to both.
 
