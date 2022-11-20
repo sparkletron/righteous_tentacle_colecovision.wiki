@@ -8,7 +8,7 @@ All parts listed were removed from the Colecovision main board. RF board will be
 <th>Type</th>
 <th>Package</th>
 <th>Marked/Original Value</th>
-<th>Tested/Actual Value</th>
+<th>Tested/Update Value</th>
 </tr>
 <tr>
 <td>U17, U10, U14, U12, U15, U13, U11, U16</td>
