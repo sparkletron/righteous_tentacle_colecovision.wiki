@@ -201,7 +201,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>R14, R12, R37, R16, R34, R10, R35, R17, R8</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 Pin Axle</td>
-<td>O,O,R Gold, 3.3k 5% </td>
+<td>O,O,R Gold, 3.3k 5%</td>
 <td>Checked, verified to be 3.3k</td>
 </tr>
 <tr>
@@ -212,11 +212,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Check, verified to be 10k</td>
 </tr>
 <tr>
-<td>R55, R20, R18, R76, R19</td>
+<td>R55, R20, R76, R19,R18</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
-<td>B,G,R Gold, 1.5k 5%</td>
-<td>Check, verified to be 1.5k</td>
+<td>B,GRY,R Gold, 1.8k 5%</td>
+<td>Check, verified to be 1.8k</td>
 </tr>
 <tr>
 <td>R27, R24</td>
@@ -231,6 +231,34 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,BL,R Gold, 1k 5%</td>
 <td>Check, verified to be 1k</td>
+</tr>
+<tr>
+<td>R41, R40, R42</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>O,W,B Gold, 390R 5%</td>
+<td>Check, verified to be 390</td>
+</tr>
+<tr>
+<td>R71, R77, R69</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,R,O Gold, 22k 5%</td>
+<td>Check verified to be 22k</td>
+</tr>
+<tr>
+<td>R23, R22</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,V,B Gold, 270R 5%</td>
+<td>Check verified to be 270R</td>
+</tr>
+<tr>
+<td> R25,R79,R21,R1</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRN,R Gold, 1.5k 5% </td>
+<td>Check, verified to be 1.5k</td>
 </tr>
 </table>
 
