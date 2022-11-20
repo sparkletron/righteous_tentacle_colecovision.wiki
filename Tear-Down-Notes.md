@@ -46,12 +46,11 @@ Solder wick is your friend for this assembly. I recommend the Techspray Prowick 
 
 #### Reference Images Found On The NET
 
-There are plenty of images of Colecovision boards on the net, and I had taken plenty but forgot to take one that showed the main board with the RF board off. A blogger came to the rescue with there RGB mod blog. I have added the image with references here so if the blog goes down its still a part of this project. This board is also a closed match to my F board. Though there is an odd difference in resistors between F vs F1 for R5/R6. At least I think there is. All board photos are of my H2 board. My second mistake of the project. I didn't take pics of both boards.
+There are plenty of images of Colecovision boards on the net, and I had taken plenty but forgot to take one that showed the main board with the RF board off. A blogger came to the rescue with there RGB mod blog (https://yesterware.blogspot.com/2020/04/colecovision-rgb-mod.html). I have added the image with references here so if the blog goes down its still a part of this project. This board is also a closed match to my F board. Though there is an odd difference in resistors between F vs F1 for R5/R6. At least I think there is. All board photos are of my H2 board. My second mistake of the project. I didn't take pics of both boards.
 
 <div class="RF section">
-<a href="https://yesterware.blogspot.com/2020/04/colecovision-rgb-mod.html">
-  <img src="pics/outside_sources/Coleco_clean_mobo_TMS_circled.jpg" width="33%" height="33%"></a>
-  <p>Credit to blogger samson7point1 for the image.
+  <img src="pics/outside_sources/Coleco_clean_mobo_TMS_circled.jpg" width="33%" height="33%">
+  <a href="https://yesterware.blogspot.com/2020/04/colecovision-rgb-mod.html"> <p>Credit to blogger samson7point1 for the image.</a>
 </div>
 
 #### Component Removal
