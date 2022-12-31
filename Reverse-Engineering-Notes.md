@@ -9,3 +9,7 @@ To back track, I'm starting at the CPU and working my way out. Ending the trace 
 ## 2022-12-29, PCB Reverse Day 2
 
 Productivity is a bit low today, due to a redraw of the schematic. Divided it up into its subsections and the flow is much easier now. All the data lines have been traced out, which is fairly easy if you know how the parts have to be connected. TI stuff is bit reversed. Other than that everything is D0 to D0 and so on and so forth. Pins 8,9,10,11,12,13,14, and 15 have been traced.
+
+## 2022-12-31, PCB Reverse Day 3-4
+
+Only completed one i/o line on day 3, combined log with day 4. Completed tracing out all of the Z80 lines to some device (IC, Passive, or Transistor). Most of it makes sense and has a reason behind it. The oddity seems to be A0 of the address line being tied to the mode pin of the TMS9928. Though it does make some sense, a odd address is one mode and even is another when enabled. Z80 CPU has been completed.
