@@ -12,4 +12,4 @@ Productivity is a bit low today, due to a redraw of the schematic. Divided it up
 
 ## 2022-12-31, PCB Reverse Day 3-4
 
-Only completed one i/o line on day 3, combined log with day 4. Completed tracing out all of the Z80 lines to some device (IC, Passive, or Transistor). Most of it makes sense and has a reason behind it. The oddity seems to be A0 of the address line being tied to the mode pin of the TMS9928. Though it does make some sense, a odd address is one mode and even is another when enabled. Z80 CPU has been completed.
+Only completed one i/o line on day 3, combined log with day 4. Completed tracing out all of the Z80 lines to some device (IC, Passive, or Transistor). Most of it makes sense and has a reason behind it. The oddity seems to be A0 of the address line being tied to the mode pin of the TMS9928. Though it does make some sense, a odd address is one mode and even is another when enabled. Also just to add, tracing is done by buzzing out the board. Essentially just using my eyes and the continuity function of my multi-meter to test connections from point to point. Z80 CPU has been completed.
