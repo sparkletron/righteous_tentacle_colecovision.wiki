@@ -28,7 +28,7 @@ All parts listed were removed from the Colecovision two PCB boards. Main board i
 </tr>
 <tr>
 <td>U2</td>
-<td>IC, Masked ROM Size??? Speed 50 NS</td>
+<td>IC, Masked ROM 256b Speed 50 NS</td>
 <td>DIP-24</td>
 <td>MK36A16N-5</td>
 <td>MK36A16N-5</td>
