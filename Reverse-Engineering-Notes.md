@@ -13,3 +13,9 @@ Productivity is a bit low today, due to a redraw of the schematic. Divided it up
 ## 2022-12-31, PCB Reverse Day 3-4
 
 Only completed one i/o line on day 3, combined log with day 4. Completed tracing out all of the Z80 lines to some device (IC, Passive, or Transistor). Most of it makes sense and has a reason behind it. The oddity seems to be A0 of the address line being tied to the mode pin of the TMS9928. Though it does make some sense, a odd address is one mode and even is another when enabled. Also just to add, tracing is done by buzzing out the board. Essentially just using my eyes and the continuity function of my multi-meter to test connections from point to point. Z80 CPU has been completed.
+
+## 2023-01-02, PCB Reverse Day 5
+
+After a bit of time off I decided to try and complete some of the easier to trace subsystems. Video is easy since it is a duplication of the TI app sheet. Sound has only a few pins, cart IO port only had a few more, and decoder logic seemed easy to follow. All the those have been completed. Started updating some of the label names to reflect what they actually do vs the old IC_PIN version. Nothing really struct me as odd. 
+
+Whats left is the controller ports, clock/reset/logic (need to work on cleaning up the block), io ports expansion port, RF modulator, and power supply unit.
