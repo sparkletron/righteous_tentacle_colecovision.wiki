@@ -544,7 +544,7 @@ LCR Meter values @ 1khz:
 <td>Checked, value verified.</td>
 </tr>
 <tr>
-<td>RF_C4, RF_C6, RF_C7</td>
+<td>RF_C4, RF_C5, RF_C7</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>47J (47 pF)</td>
