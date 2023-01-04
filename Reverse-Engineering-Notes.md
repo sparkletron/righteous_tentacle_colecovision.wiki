@@ -16,6 +16,10 @@ Only completed one i/o line on day 3, combined log with day 4. Completed tracing
 
 ## 2023-01-02, PCB Reverse Day 5
 
-After a bit of time off I decided to try and complete some of the easier to trace subsystems. Video is easy since it is a duplication of the TI app sheet. Sound has only a few pins, cart IO port only had a few more, and decoder logic seemed easy to follow. All the those have been completed. Started updating some of the label names to reflect what they actually do vs the old IC_PIN version. Nothing really struct me as odd. 
+After a bit of time off I decided to try and complete some of the easier to trace subsystems. Video is easy since it is a duplication of the TI app sheet. Sound has only a few pins, cart IO port only had a few more, and decoder logic seemed easy to follow. All the those have been completed. Started updating some of the label names to reflect what they actually do vs the old IC_PIN version. Nothing really struct me as odd.
 
 Whats left is the controller ports, clock/reset/logic (need to work on cleaning up the block), io ports expansion port, RF modulator, and power supply unit.
+
+## 2023-01-03, PCB Reverse Day 6
+
+Finished the clock, reset, misc logic, power supply, and controller logic. Needs a revision to make it look better. Its  bit insane how the clock circuit is put together. The damn thing uses harmonics to generate the other clocks. Honestly it seems like an engineer was trying to be clever. I can't imagine its cheaper than using a proper clock crystals. Since 3.58 is NTSC and cheap and the TI one was plentiful. The two sound/video devices that use them are not synchronous busses, so it frankly makes zero sense, heck I doubt they are actually phase coherent. Which will be something interesting to check on the original intact coleco. RF modulator, and some pins on the expansion port left.
