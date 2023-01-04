@@ -22,4 +22,10 @@ Whats left is the controller ports, clock/reset/logic (need to work on cleaning 
 
 ## 2023-01-03, PCB Reverse Day 6
 
-Finished the clock, reset, misc logic, power supply, and controller logic. Needs a revision to make it look better. Its  bit insane how the clock circuit is put together. The damn thing uses harmonics to generate the other clocks. Honestly it seems like an engineer was trying to be clever. I can't imagine its cheaper than using a proper clock crystals. Since 3.58 is NTSC and cheap and the TI one was plentiful. The two sound/video devices that use them are not synchronous busses, so it frankly makes zero sense, heck I doubt they are actually phase coherent. Which will be something interesting to check on the original intact coleco. RF modulator, and some pins on the expansion port left.
+Finished the clock, reset, misc logic, power supply, and controller logic. Needs a revision to make it look better. Its bit insane how the clock circuit is put together. The damn thing uses harmonics to generate the other clocks. Honestly it seems like an engineer was trying to be clever. I can't imagine its cheaper than using a proper clock crystals. Since 3.58 is NTSC and cheap and the TI one was plentiful. The two sound/video devices that use them are not synchronous busses, so it frankly makes zero sense, heck I doubt they are actually phase coherent. Which will be something interesting to check on the original intact coleco. RF modulator, and some pins on the expansion port left.
+
+## 2023-01-04, PCB Reverse Day 7
+
+Real quick, finished the RF modulator and expansion port. The rough draft is complete. The RF and clock sections are rough and will need a few passes to cleanup. The RF is really bad, its just a very confusing circuit due to the way its designed. Partly due to the expansion port having to switch one the inputs for a composite video feed. Essentially the expansion port can mix sound, or change to a composite video source. 
+
+Ok random idea, hook up a laser disc to the expansion, and code a game can generate graphics and go back and forth. It would of been much more interesting to mix it in with the TMS9918. Could be a fun change in a future version.
