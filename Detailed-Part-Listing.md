@@ -448,8 +448,8 @@ LCR Meter values @ 1khz:
 <td>Y1</td>
 <td>Crystal</td>
 <td>2 pin radial</td>
-<td>15.9090 Mhz</td>
-<td>15.9090 Mhz</td>
+<td>7.159090 Mhz</td>
+<td>7.159090 Mhz</td>
 </tr>
 <tr>
 <td>S1</td>
