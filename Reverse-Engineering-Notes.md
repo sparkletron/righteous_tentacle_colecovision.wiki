@@ -26,6 +26,14 @@ Finished the clock, reset, misc logic, power supply, and controller logic. Needs
 
 ## 2023-01-04, PCB Reverse Day 7
 
-Real quick, finished the RF modulator and expansion port. The rough draft is complete. The RF and clock sections are rough and will need a few passes to cleanup. The RF is really bad, its just a very confusing circuit due to the way its designed. Partly due to the expansion port having to switch one the inputs for a composite video feed. Essentially the expansion port can mix sound, or change to a composite video source. 
+Real quick, finished the RF modulator and expansion port. The rough draft is complete. The RF and clock sections are rough and will need a few passes to cleanup. The RF is really bad, its just a very confusing circuit due to the way its designed. Partly due to the expansion port having to switch one the inputs for a composite video feed. Essentially the expansion port can mix sound, or change to a composite video source.
 
 Ok random idea, hook up a laser disc to the expansion, and code a game can generate graphics and go back and forth. It would of been much more interesting to mix it in with the TMS9918. Could be a fun change in a future version.
+
+## 2023-02-05, PCB was done a while ago
+
+Whoops, I did finish reversing the PCB after the last pass. I did do a double check against open source references. Fixed a few mistakes, but overall it was pretty good. Plus mine had some corrections for the refs, since they were also self generated, or a different version of the board. 
+
+What has been done is PCB work. The few days leading up to today and placing major things such as the cart ports,  board dimensions, and mounting holes. With these placed a rough board was milled out and test fitted. This was close, and after a few tweaks is perfect.
+
+Next was component placement. I figured out a interesting way of doing this. Essentially I scaled the high resolution PCB boards in gimp as one layer. Then I placed the front copper layer on top. Used the auto select tool to select all white space and delete it. This made it transparent. With this I was able to lay my board on top of the original and place components close to where they were originally located. There will be some differences since this will use either the orignal parts, new parts, new old stock parts, or a mix of the previous 3. Main board done, RF board is next, then PCB routing.
