@@ -37,3 +37,7 @@ Whoops, I did finish reversing the PCB after the last pass. I did do a double ch
 What has been done is PCB work. The few days leading up to today and placing major things such as the cart ports,  board dimensions, and mounting holes. With these placed a rough board was milled out and test fitted. This was close, and after a few tweaks is perfect.
 
 Next was component placement. I figured out a interesting way of doing this. Essentially I scaled the high resolution PCB boards in gimp as one layer. Then I placed the front copper layer on top. Used the auto select tool to select all white space and delete it. This made it transparent. With this I was able to lay my board on top of the original and place components close to where they were originally located. There will be some differences since this will use either the orignal parts, new parts, new old stock parts, or a mix of the previous 3. Main board done, RF board is next, then PCB routing.
+
+## 2023-03-05, PCB Work continues
+
+Haven't been able to spend as much time working on this. Though I finally got the rough draft done of the PCB. At this point its good enough for public release as a early beta/rough draft of the schematic and pcb. NEEDS lots of work to cleanup and fix. Nets are routed close to where they are on the original board. 3D pieces need to be added. So much more to do, but at least its looking like a board at this point.
