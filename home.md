@@ -1,6 +1,9 @@
-## Reverse Engineering The Colecovision
+# Reverse Engineering The Colecovision
 
 ### Idea
+
+**Warning**
+IMAGES ARE BROKEN ON GITHUB AT THE MOMENT.
 
 This project is about the process of reverse engineering a system. The process being how to setup a project, document it, and accomplish the goal.
 
