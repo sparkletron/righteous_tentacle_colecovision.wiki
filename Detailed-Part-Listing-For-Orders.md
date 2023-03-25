@@ -184,12 +184,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>X104Z, 100,000pF (100nF)</td>
-<td>X104Z, Measured between 80nF to 100nF</td>
+<td>DC0.1/50-7</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-micro-F-50V-plusmn-20-\_15270.html
 </td>
 </tr>
 <tr>
@@ -197,12 +196,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>V103J, 10,000pF (10nF)</td>
-<td>V103J, Measured between 10nF to 10nF</td>
+<td>DC0.01/50</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC-01-50-James-Electronics-Ceramic-Disc-Capacitor-0-01uF-50-VDC-20-80-6mm-Body-Diameter_2301271.html
 </td>
 </tr>
 <tr>
@@ -210,12 +208,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>X473M, 47,000pF (47nF)</td>
-<td>X473M, Measured between 45nF to 48nF.</td>
+<td>DC0.047/50</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC-047-50-Jameco-ValuePro-0-047uF-47nF-50V-plusmn-20-Ceramic-Disc-Capacitor_2289847.html
 </td>
 </tr>
 <tr>
@@ -223,12 +220,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>101J, 100pF</td>
-<td>101J, Measured 97.8pF</td>
+<td>DC100/50</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC100-50-James-Electronics-Ceramic-Disc-Capacitor-100pF-50-VDC-5-5mm-Body-Diameter_2300855.html
 </td>
 </tr>
 <tr>
@@ -236,12 +232,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>471, 470pF</td>
-<td>471, broken when removed.</td>
+<td>DC470/50</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF-50-VDC-10-5mm-Body-Diameter_2301991.html
 </td>
 </tr>
 <tr>
@@ -258,29 +253,15 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 </td>
 </tr>
 <tr>
-<td>C4</td>
+<td>C4, C70</td>
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>68, 68pF</td>
-<td>68, Measured 69.0pF</td>
+<td>DC68</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>C70</td>
-<td>Ceramic Disc Capacitor, Green</td>
-<td>2 Pin Disc</td>
-<td>68J, 68pF</td>
-<td>68J, Measured 68.8pF</td>
-<td>
-
-</td>
-<td>
-
+https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF-50-VDC-10-5mm-Body-Diameter_2301991.html
 </td>
 </tr>
 <tr>
@@ -288,12 +269,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>47J, 47pF</td>
-<td>47J, Measured 48.9pF</td>
+<td>DC47</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\_15512.html
 </td>
 </tr>
 <tr>
@@ -301,12 +281,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>151J, 150pF</td>
-<td>151J, Measured 154.7pF</td>
+<td>DC150/50-Y5P</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/DC150-50-Y5P-James-Electronics-Ceramic-Disc-Capacitor-150pf-50-VDC-10-6mm-Body-Diameter_2301743.html
 </td>
 </tr>
 <tr>
@@ -327,12 +306,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Electrolytic Radial Capacitor, Pink, Polarized.</td>
 <td>2 Pin Radial</td>
 <td>10uF, 16v</td>
-<td>10uF, 16v Measured between 10uF to 10.9 uF</td>
+<td>RB10/16-R</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/RB10-16-R-Jameco-ValuePro-Capacitor-Radial-10-uF-16VDC-20-105C-5x11x2mm_330692.html
 </td>
 </tr>
 <tr>
@@ -340,12 +318,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Tantalum Capacitor</td>
 <td>2 Pin Disc</td>
 <td>10, 10uF</td>
-<td>10, Measured 10.1uF</td>
+<td>TM10/16</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacitor_94060.html
 </td>
 </tr>
 <tr>
