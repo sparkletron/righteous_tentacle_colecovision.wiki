@@ -10,9 +10,9 @@ The methods are pretty conventional for this tear down. The enclosure is a plast
 
 ### Overall
 
-<img src="../blob/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg" width="50%" height="50%">
+<img src="pics/control_unit/IMG_20221109_202942104_HDR.jpg" width="50%" height="50%">
 
-[[../blob/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg]]
+[[pics/control_unit/IMG_20221109_202942104_HDR.jpg]]
 
 ![My Alt Text](../blob/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg)
 
