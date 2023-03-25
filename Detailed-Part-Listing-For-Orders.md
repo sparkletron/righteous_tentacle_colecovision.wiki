@@ -10,14 +10,23 @@ Contains information for ordering new parts to build the project from various su
 <th>Type</th>
 <th>Package</th>
 <th>Marked/Original Value</th>
-<th>Tested/Update Value</th>
+<th>Update Value</th>
+<th>Supplier</th>
+<th>Link</th>
 </tr>
 <tr>
 <td>U17, U10, U14, U12, U15, U13, U11, U16</td>
 <td>IC Memory, Dynamic RAM 16K 1-Bit</td>
 <td>DIP-16</td>
 <td>MN4116-15</td>
-<td>MN4516-15</td>
+<td>4116-150</td>
+<td>Unicorn Electronics</td>
+<td>
+
+https://www.unicornelectronics.com/IC/DYNAMIC.html
+
+https://www.ebay.com/itm/225118724423?hash=item346a1f2147:g:vqAAAOSwpxVi9ZgR
+</td>
 </tr>
 <tr>
 <td>U9</td>
@@ -25,27 +34,49 @@ Contains information for ordering new parts to build the project from various su
 <td>DIP-40</td>
 <td>TMS9928AN</td>
 <td>TMS9928AN</td>
+<td>Unicorn Electronics</td>
+<td>
+
+https://www.unicornelectronics.com/IC/MISCELLANEOUS.html
+
+https://www.ebay.com/itm/222387146999?hash=item33c74e90f7:g:plUAAMXQ97RRHEk9
+</td>
 </tr>
 <tr>
 <td>U2</td>
 <td>IC, Masked ROM 256b Speed 50 NS</td>
 <td>DIP-24</td>
 <td>MK36A16N-5</td>
-<td>MK36A16N-5</td>
+<td>27C64A-15</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/27C64A-15-Major-Brands-IC-EEPROM-27C64A-15-CMOS-EPROM-64K-8Kx8-bit-150ns-UV-DIP-28_266045.html
+</td>
 </tr>
 <tr>
 <td>U3, U4</td>
 <td>IC RAM, 250 NS 1024x4bit (512 byte)</td>
 <td>DIP-18</td>
 <td>MM2114N-25</td>
-<td>MM2114N-25</td>
+<td>2114N-2</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/2114N-2-Major-Brands-IC-2114N-2-CMOS-SRAM-4096-Bit-1024x4-200ns_38973.html
+</td>
 </tr>
 <tr>
 <td>U1</td>
 <td>IC Z80 CPU</td>
 <td>DIP-40</td>
 <td>Z8400A</td>
-<td>Z84C0008PEG</td>
+<td>Z80B</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/Z80B-CPU-Major-Brands-IC-Z80B-NMOS-CPU-6MHz-DIP-40-pin_35705.html
+</td>
 </tr>
 <tr>
 <td>U20</td>
@@ -53,55 +84,95 @@ Contains information for ordering new parts to build the project from various su
 <td>DIP-16</td>
 <td>SN76489AN</td>
 <td>SN76489AN</td>
+<td>ebay</td>
+<td>
+
+www.ebay.com
+</td>
 </tr>
 <tr>
 <td>U23</td>
 <td>IC Analog Switch</td>
 <td>DIP-16</td>
 <td>HEF4066BP</td>
-<td>HEF4066BP</td>
+<td>74HC4066</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC4066-Major-Brands-IC-74HC4066-Quad-Bidirectional-Analog-Switch_45971.html
+</td>
 </tr>
 <tr>
 <td>U6, U5</td>
 <td>IC 3 line to 8 line decoder</td>
 <td>DIP-16</td>
 <td>SN74LS138N</td>
-<td>SN74S138N</td>
+<td>74HC138</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC138-Major-Brands-IC-74HC138-3-to-8-LINE-DECODER-DEMULTIPLEXER_45330.html
+</td>
 </tr>
 <tr>
 <td>U8</td>
 <td>IC Dual D Flip Flop</td>
 <td>DIP-14</td>
 <td>74LS74AN</td>
-<td>74LS74AN</td>
+<td>74HC74</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC74-Major-Brands-IC-74HC74-DUAL-D-TYPE-FLIP-FLOP_46130.html
+</td>
 </tr>
 <tr>
 <td>U22</td>
 <td>IC Hex Inverting Gates</td>
 <td>DIP-14</td>
 <td>74LS04N</td>
-<td>74LS04N</td>
+<td>74HC04</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC04-Major-Brands-IC-74HC04-Hex-Inverter_45209.html
+</td>
 </tr>
 <tr>
 <td>U7</td>
 <td>IC Hex inverters with open-collector outputs</td>
 <td>DIP-14</td>
 <td>74LS05N</td>
-<td>74LS05N</td>
+<td>74HC05</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC05-Major-Brands-IC-74HC05-CMOS-Hex-Inverter_88081.html
+</td>
 </tr>
 <tr>
 <td>U24</td>
 <td>IC Quad 2-input NAND gate</td>
 <td>DIP-14</td>
 <td>DM74LS00N</td>
-<td>DM74LS00N</td>
+<td>74HC00</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC00-Major-Brands-IC-74HC00-QUAD-2-INPUT-NAND-GATE_45161.html
+</td>
 </tr>
 <tr>
 <td>U18, U19</td>
 <td>IC octal buffers and line drivers with 3 state outputs</td>
 <td>DIP-20</td>
 <td>74LS541N</td>
-<td>74LS541N</td>
+<td>74HC541</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/74HC541-Major-Brands-IC-74HC541-Tri-State-Octal-Buffer-line-Driver_46050.html
+</td>
 </tr>
 <tr>
 <td>
@@ -114,6 +185,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>X104Z, 100,000pF (100nF)</td>
 <td>X104Z, Measured between 80nF to 100nF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C1, C61, C99, C65, C98, C57, C78</td>
@@ -121,6 +198,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>V103J, 10,000pF (10nF)</td>
 <td>V103J, Measured between 10nF to 10nF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C69, C60, C101, C103</td>
@@ -128,6 +211,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>X473M, 47,000pF (47nF)</td>
 <td>X473M, Measured between 45nF to 48nF.</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C102, C104</td>
@@ -135,6 +224,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>101J, 100pF</td>
 <td>101J, Measured 97.8pF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C63, C62</td>
@@ -142,6 +237,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>471, 470pF</td>
 <td>471, broken when removed.</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C64</td>
@@ -149,6 +250,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>121, 120pF</td>
 <td>121, broken when removed.</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C4</td>
@@ -156,6 +263,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>68, 68pF</td>
 <td>68, Measured 69.0pF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C70</td>
@@ -163,6 +276,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>68J, 68pF</td>
 <td>68J, Measured 68.8pF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C90</td>
@@ -170,6 +289,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>47J, 47pF</td>
 <td>47J, Measured 48.9pF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C91</td>
@@ -177,6 +302,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>151J, 150pF</td>
 <td>151J, Measured 154.7pF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C92</td>
@@ -184,6 +315,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>82J, 82pF</td>
 <td>82J, Measured 82.7pF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C3, C16, C68, C87, C34, C36</td>
@@ -191,6 +328,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Radial</td>
 <td>10uF, 16v</td>
 <td>10uF, 16v Measured between 10uF to 10.9 uF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>C106</td>
@@ -198,6 +341,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Disc</td>
 <td>10, 10uF</td>
 <td>10, Measured 10.1uF</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R14, R12, R37, R16, R34, R10, R35, R17, R8</td>
@@ -205,6 +354,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 Pin Axle</td>
 <td>O,O,R Gold, 3.3k 5%</td>
 <td>Checked, verified to be 3.3k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R70, R72, R49, R43</td>
@@ -212,6 +367,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin Axle</td>
 <td>B,BL,O Gold, 10k 5%</td>
 <td>Check, verified to be 10k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R55, R20, R76, R19,R18</td>
@@ -219,6 +380,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,GRY,R Gold, 1.8k 5%</td>
 <td>Check, verified to be 1.8k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R27, R24</td>
@@ -226,6 +393,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,BL,Y Gold, 100k 5%</td>
 <td>Check, verified to be 100k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R64, R61, R39, R78</td>
@@ -233,6 +406,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,BL,R Gold, 1k 5%</td>
 <td>Check, verified to be 1k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R41, R40, R42</td>
@@ -240,6 +419,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>O,W,B Gold, 390R 5%</td>
 <td>Check, verified to be 390</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R71, R77, R69</td>
@@ -247,6 +432,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>R,R,O Gold, 22k 5%</td>
 <td>Check verified to be 22k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>N/A</td>
@@ -254,6 +445,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>4 pin through hole</td>
 <td>custom part</td>
 <td>custom part</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R25, R79, R21, R1</td>
@@ -261,6 +458,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,GRN,R Gold, 1.5k 5%</td>
 <td>Check, verified to be 1.5k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R48</td>
@@ -268,6 +471,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>Y,V,Y Gold 470k 5 %</td>
 <td>Check, verified to be 470k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R26</td>
@@ -275,6 +484,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>Y,V,B Gold 470R 5%</td>
 <td>Check, verified to be 470R</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R73</td>
@@ -282,6 +497,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>Y,V,R Gold 4.7k 5%</td>
 <td>check, verified to be 4.7k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R60</td>
@@ -289,6 +510,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>Y,V,BL Gold 47R 5%</td>
 <td>Check, verified to be 47R</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R9</td>
@@ -296,6 +523,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,BL,GRN Gold 1M 5%</td>
 <td>Check, verified to be 1M</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R7</td>
@@ -303,6 +536,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>W,B,O Gold 91k 5%</td>
 <td>Check, verified to be 91k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R15</td>
@@ -310,6 +549,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>R,V,R Gold 2.7k 5%</td>
 <td>Check, verified to be 2.7k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R11</td>
@@ -317,6 +562,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,GRY,B Gold 180R 5%</td>
 <td>Check, verified to be 180R</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R13</td>
@@ -324,6 +575,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>B,B,R Gold 1.1k 5%</td>
 <td>Check, verified to be 1.1k</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R5</td>
@@ -331,6 +588,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>GRY,R,B Gold 820R 5%</td>
 <td>Check, verified to 820R BUT value does not match F1 or H2 version boards, They use 330R</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R6</td>
@@ -338,6 +601,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>GRY,R,B Gold 820R 5%</td>
 <td>Check, verified to 820R BUT value does not match F1 or H2 version boards, they use 620R</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>R67, R65, R62, R23, R22</td>
@@ -345,6 +614,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>R,V,B Gold 270R 5%</td>
 <td>Check, verified to be 270R</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>U25</td>
@@ -352,6 +627,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>SIP 8 pin</td>
 <td>22K k27</td>
 <td>Check and lookup, this is a 22k common pin resistor network.</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>U26</td>
@@ -359,6 +640,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>SIP 8 pin</td>
 <td>IAM 2237</td>
 <td>Check and lookup, this is a 22k common pin resistor network. No idea why one is a IAM part and the other isn't. The H2 board has the same two different parts of same value. Maybe tolerance? Wattage?</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>Q2, Q3, Q6</td>
@@ -366,6 +653,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>3 pin TO-92</td>
 <td>2N3906 PNP</td>
 <td>Checked</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>Q5, Q4</td>
@@ -373,6 +666,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>3 pin TO-92</td>
 <td>2N3904 NPN</td>
 <td>Checked</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>CR1, CR2</td>
@@ -380,6 +679,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin axle</td>
 <td>1N914 type</td>
 <td>Typical small signal diode. Checked, 1N914 is fine.</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>L17, L15, L9</td>
@@ -387,6 +692,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin radial</td>
 <td>Y,R,BL 42 uH</td>
 <td>Check, verified to be 42uH @ 1khz</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>L2, L3, L4, L10</td>
@@ -394,6 +705,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin radial</td>
 <td>B,BL,BL 10uH</td>
 <td>Check, verified to be 10uH @ 1khz</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>L8, L7</td>
@@ -401,6 +718,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin radial</td>
 <td>B,R,B, 120uH</td>
 <td>Check, verified to be 120 uH</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>L14</td>
@@ -408,6 +731,12 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>2 pin radial</td>
 <td>R,V,Y 270,000 uH</td>
 <td>Check, could not verify marked value. 270H seems insane, but the color code is correct and all other inductors check out fine. From online sources 2.7 uH seems to be the value. The measured value, after checking with two LCR meters is 2.7uH. The color code is odd for sure. Final value: 2.7uH</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>L5, L6</td>
@@ -422,6 +751,12 @@ LCR Meter values @ 1khz:
 
 2: 11.9 uH
 </td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>J5, J6</td>
@@ -429,6 +764,12 @@ LCR Meter values @ 1khz:
 <td>Right angle Through hole</td>
 <td>DB9</td>
 <td>DB9</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>J4</td>
@@ -436,6 +777,12 @@ LCR Meter values @ 1khz:
 <td>8 pin through hole SIP</td>
 <td>Custom part, metal wires encased in plastic SIP</td>
 <td>Custom part, metal wires encased in plastic SIP</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>J1</td>
@@ -443,6 +790,12 @@ LCR Meter values @ 1khz:
 <td>30 pin DIP</td>
 <td>AMP 532634-1 8227</td>
 <td>AMP 532634-1 8227</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>Y1</td>
@@ -450,6 +803,12 @@ LCR Meter values @ 1khz:
 <td>2 pin radial</td>
 <td>7.159090 Mhz</td>
 <td>7.159090 Mhz</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>S1</td>
@@ -457,6 +816,12 @@ LCR Meter values @ 1khz:
 <td>2 pin radial</td>
 <td>no markings, plastic with plunger</td>
 <td>no markings, plastic with plunger</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>S2</td>
@@ -464,8 +829,20 @@ LCR Meter values @ 1khz:
 <td>6 pin through hole</td>
 <td>uio, 4 Amp 125VAC, .5 amp 125VDC, 1.5 Amp 250VAC</td>
 <td>uio, 4 Amp 125VAC, .5 amp 125VDC, 1.5 Amp 250VAC</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
+<td>
+
+</td>
+<td>
+
+</td>
 <td>
 
 </td>
