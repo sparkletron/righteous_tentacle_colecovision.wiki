@@ -11,7 +11,7 @@ The methods are pretty conventional for this tear down. The enclosure is a plast
 ### Overall
 ![GU 640 scale](https://user-images.githubusercontent.com/3502462/227730934-ef2bf7f7-bf69-40fd-8839-e984f29aa3f9.jpg)
 
-<img src="../blob/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg" onerror="this.onerror=null; this.src='https://media.githubusercontent.com/media/sparkletron/righteous_tentacle_colecovision/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg'" alt="" width="50%" height="50%">
+<img src="pics/control_unit/IMG_20221109_202942104_HDR.jpg" onerror="this.onerror=null; this.src='https://media.githubusercontent.com/media/sparkletron/righteous_tentacle_colecovision/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg'" alt="" width="50%" height="50%">
 
 Reason for removing the components from the PCB is to trace all the of the connections. The nature of a double sided PCB is the top mounted through hole parts hide traces and make the effort harder. The process of taking the Colecovision down to the final result took a few days. The final result is every single piece of the unit being separated from the assembly. Only issues were the loss of the front sticker (on purpose) and breaking the z80 CPU (not on purpose). Other wise all parts are documented, organized and marked. The control device also exists and has a identical board revision so any issues in the process can be corrected by checking the control.
 
