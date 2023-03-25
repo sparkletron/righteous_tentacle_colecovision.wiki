@@ -11,7 +11,7 @@ The methods are pretty conventional for this tear down. The enclosure is a plast
 ### Overall
 ![GU 640 scale](https://user-images.githubusercontent.com/3502462/227730934-ef2bf7f7-bf69-40fd-8839-e984f29aa3f9.jpg)
 
-<img src="blob/pics/control_unit/IMG_20221109_202942104_HDR.jpg" width="50%" height="50%">
+<img src="../blob/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg" width="50%" height="50%">
 
 [[../blob/master/pics/control_unit/IMG_20221109_202942104_HDR.jpg]]
 
