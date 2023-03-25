@@ -188,7 +188,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-micro-F-50V-plusmn-20-\_15270.html
+https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-micro-F-50V-plusmn-20-\\\_15270.html
 </td>
 </tr>
 <tr>
@@ -273,7 +273,7 @@ https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\_15512.html
+https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\\\_15512.html
 </td>
 </tr>
 <tr>
@@ -330,12 +330,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 Pin Axle</td>
 <td>O,O,R Gold, 3.3k 5%</td>
-<td>Checked, verified to be 3.3k</td>
+<td>CF1/4W332JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W332JRC-Jameco-ValuePro-Resistor-Carbon-Film-3-3k-Ohm-1-4-Watt-5-\_690988.html
 </td>
 </tr>
 <tr>
@@ -343,12 +342,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin Axle</td>
 <td>B,BL,O Gold, 10k 5%</td>
-<td>Check, verified to be 10k</td>
+<td>CF1/4W103JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W103JRC-Jameco-ValuePro-Resistor-Carbon-Film-10k-Ohm-1-4-Watt-5-Axial_691104.html
 </td>
 </tr>
 <tr>
@@ -356,12 +354,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRY,R Gold, 1.8k 5%</td>
-<td>Check, verified to be 1.8k</td>
+<td>CF1/4W182JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W182JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-8K-Ohm-1K8-5-1-4-Watt_690929.html
 </td>
 </tr>
 <tr>
@@ -369,12 +366,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,BL,Y Gold, 100k 5%</td>
-<td>Check, verified to be 100k</td>
+<td>CF1/4W104JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W104JRC-Jameco-ValuePro-Resistor-Carbon-Film-100k-Ohm-1-4-Watt-5-\_691340.html
 </td>
 </tr>
 <tr>
@@ -382,12 +378,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,BL,R Gold, 1k 5%</td>
-<td>Check, verified to be 1k</td>
+<td>CF1/4W102JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W102JRC-Jameco-ValuePro-Resistor-Carbon-Film-1k-Ohm-1-4-Watt-5-\_690865.html
 </td>
 </tr>
 <tr>
@@ -395,12 +390,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>O,W,B Gold, 390R 5%</td>
-<td>Check, verified to be 390</td>
+<td>CF1/4W391JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W391JRC-Jameco-ValuePro-Resistor-Carbon-Film-390-Ohm-5-1-4-Watt_690769.html
 </td>
 </tr>
 <tr>
@@ -408,12 +402,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>R,R,O Gold, 22k 5%</td>
-<td>Check verified to be 22k</td>
+<td>CF1/4W223JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-Ohm-1-4-Watt-5-\_691180.html
 </td>
 </tr>
 <tr>
@@ -434,12 +427,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRN,R Gold, 1.5k 5%</td>
-<td>Check, verified to be 1.5k</td>
+<td>CF1/4W152JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W152JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-5k-Ohm-1-4-Watt-5-\_690902.html
 </td>
 </tr>
 <tr>
@@ -447,12 +439,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Y,V,Y Gold 470k 5 %</td>
-<td>Check, verified to be 470k</td>
+<td>CF1/4W474JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W474JRC-Jameco-ValuePro-Resistor-Carbon-Film-470k-Ohm-1-4-Watt-5-\_691500.html
 </td>
 </tr>
 <tr>
@@ -460,12 +451,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Y,V,B Gold 470R 5%</td>
-<td>Check, verified to be 470R</td>
+<td>CF1/4W471JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W471JRC-Jameco-ValuePro-Resistor-Carbon-Film-470-Ohm-1-4-Watt-5-\_690785.html
 </td>
 </tr>
 <tr>
@@ -473,12 +463,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Y,V,R Gold 4.7k 5%</td>
-<td>check, verified to be 4.7k</td>
+<td>CF1/4W472JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\_691024.html
 </td>
 </tr>
 <tr>
@@ -486,12 +475,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Y,V,BL Gold 47R 5%</td>
-<td>Check, verified to be 47R</td>
+<td>CF1/4W472JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\_691024.html
 </td>
 </tr>
 <tr>
@@ -499,12 +487,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,BL,GRN Gold 1M 5%</td>
-<td>Check, verified to be 1M</td>
+<td>CF1/4W105JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W105JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-0M-Ohm-1-4-Watt-5-\_691585.html
 </td>
 </tr>
 <tr>
@@ -512,12 +499,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>W,B,O Gold 91k 5%</td>
-<td>Check, verified to be 91k</td>
+<td>CF1/4W913JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W913JRC-Jameco-ValuePro-Resistor-Carbon-Film-91K-Ohm-1-4-Watt-5-\_691331.html
 </td>
 </tr>
 <tr>
@@ -525,12 +511,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>R,V,R Gold 2.7k 5%</td>
-<td>Check, verified to be 2.7k</td>
+<td>CF1/4W272JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W272JRC-Jameco-ValuePro-Resistor-Carbon-Film-2-7k-Ohm-1-4-Watt-5-\_690961.html
 </td>
 </tr>
 <tr>
@@ -538,12 +523,11 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRY,B Gold 180R 5%</td>
-<td>Check, verified to be 180R</td>
+<td>CF1/4W223JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-Ohm-1-4-Watt-5-\_691180.html
 </td>
 </tr>
 <tr>
@@ -551,38 +535,23 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,B,R Gold 1.1k 5%</td>
-<td>Check, verified to be 1.1k</td>
+<td>CF1/4W112JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>R5</td>
-<td>Carbon 1/4 watt resistor</td>
-<td>2 pin axle</td>
-<td>GRY,R,B Gold 820R 5%</td>
-<td>Check, verified to 820R BUT value does not match F1 or H2 version boards, They use 330R</td>
-<td>
-
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W112JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-1K-Ohm-1K1-5-1-4-Watt_690873.html
 </td>
 </tr>
 <tr>
-<td>R6</td>
+<td>R5, R6</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>GRY,R,B Gold 820R 5%</td>
-<td>Check, verified to 820R BUT value does not match F1 or H2 version boards, they use 620R</td>
+<td>CF1/4W821JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W821JRC-Jameco-ValuePro-Resistor-Carbon-Film-820-Ohm-5-1-4-Watt_690849.html
 </td>
 </tr>
 <tr>
@@ -590,33 +559,19 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>R,V,B Gold 270R 5%</td>
-<td>Check, verified to be 270R</td>
+<td>CF1/4W271JRC</td>
+<td>Jameco</td>
 <td>
 
-</td>
-<td>
-
+https://www.jameco.com/z/CF1-4W271JRC-Jameco-ValuePro-Resistor-Carbon-Film-270-Ohm-1-4-Watt-5-\_690726.html
 </td>
 </tr>
 <tr>
-<td>U25</td>
+<td>U25, U26</td>
 <td>Thick Film Resistor Network</td>
 <td>SIP 8 pin</td>
 <td>22K k27</td>
 <td>Check and lookup, this is a 22k common pin resistor network.</td>
-<td>
-
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>U26</td>
-<td>Thick Film Resistor Network</td>
-<td>SIP 8 pin</td>
-<td>IAM 2237</td>
-<td>Check and lookup, this is a 22k common pin resistor network. No idea why one is a IAM part and the other isn't. The H2 board has the same two different parts of same value. Maybe tolerance? Wattage?</td>
 <td>
 
 </td>
