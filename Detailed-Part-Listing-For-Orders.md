@@ -1,0 +1,716 @@
+[[_TOC_]]
+
+Contains information for ordering new parts to build the project from various suppliers.
+
+## MAIN BOARD
+
+<table>
+<tr>
+<th>Designation</th>
+<th>Type</th>
+<th>Package</th>
+<th>Marked/Original Value</th>
+<th>Tested/Update Value</th>
+</tr>
+<tr>
+<td>U17, U10, U14, U12, U15, U13, U11, U16</td>
+<td>IC Memory, Dynamic RAM 16K 1-Bit</td>
+<td>DIP-16</td>
+<td>MN4116-15</td>
+<td>MN4516-15</td>
+</tr>
+<tr>
+<td>U9</td>
+<td>IC Video Display Processor</td>
+<td>DIP-40</td>
+<td>TMS9928AN</td>
+<td>TMS9928AN</td>
+</tr>
+<tr>
+<td>U2</td>
+<td>IC, Masked ROM 256b Speed 50 NS</td>
+<td>DIP-24</td>
+<td>MK36A16N-5</td>
+<td>MK36A16N-5</td>
+</tr>
+<tr>
+<td>U3, U4</td>
+<td>IC RAM, 250 NS 1024x4bit (512 byte)</td>
+<td>DIP-18</td>
+<td>MM2114N-25</td>
+<td>MM2114N-25</td>
+</tr>
+<tr>
+<td>U1</td>
+<td>IC Z80 CPU</td>
+<td>DIP-40</td>
+<td>Z8400A</td>
+<td>Z84C0008PEG</td>
+</tr>
+<tr>
+<td>U20</td>
+<td>IC Sound Generator</td>
+<td>DIP-16</td>
+<td>SN76489AN</td>
+<td>SN76489AN</td>
+</tr>
+<tr>
+<td>U23</td>
+<td>IC Analog Switch</td>
+<td>DIP-16</td>
+<td>HEF4066BP</td>
+<td>HEF4066BP</td>
+</tr>
+<tr>
+<td>U6, U5</td>
+<td>IC 3 line to 8 line decoder</td>
+<td>DIP-16</td>
+<td>SN74LS138N</td>
+<td>SN74S138N</td>
+</tr>
+<tr>
+<td>U8</td>
+<td>IC Dual D Flip Flop</td>
+<td>DIP-14</td>
+<td>74LS74AN</td>
+<td>74LS74AN</td>
+</tr>
+<tr>
+<td>U22</td>
+<td>IC Hex Inverting Gates</td>
+<td>DIP-14</td>
+<td>74LS04N</td>
+<td>74LS04N</td>
+</tr>
+<tr>
+<td>U7</td>
+<td>IC Hex inverters with open-collector outputs</td>
+<td>DIP-14</td>
+<td>74LS05N</td>
+<td>74LS05N</td>
+</tr>
+<tr>
+<td>U24</td>
+<td>IC Quad 2-input NAND gate</td>
+<td>DIP-14</td>
+<td>DM74LS00N</td>
+<td>DM74LS00N</td>
+</tr>
+<tr>
+<td>U18, U19</td>
+<td>IC octal buffers and line drivers with 3 state outputs</td>
+<td>DIP-20</td>
+<td>74LS541N</td>
+<td>74LS541N</td>
+</tr>
+<tr>
+<td>
+
+C12, C10, C19, C46, C48, C47, C50, C49, C51, C8, C2, C17, C9, C7, C11, C13, C5, C100, C66, C67, C88, C26, C44, C30, C27, C24, C21, C22, C28, C31, C45, C32, C37, C40, C43, C42, C41, C89
+
+Note: C66, C67 is this type of cap even though it shows a polarized type.
+</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>X104Z, 100,000pF (100nF)</td>
+<td>X104Z, Measured between 80nF to 100nF</td>
+</tr>
+<tr>
+<td>C1, C61, C99, C65, C98, C57, C78</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>V103J, 10,000pF (10nF)</td>
+<td>V103J, Measured between 10nF to 10nF</td>
+</tr>
+<tr>
+<td>C69, C60, C101, C103</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>X473M, 47,000pF (47nF)</td>
+<td>X473M, Measured between 45nF to 48nF.</td>
+</tr>
+<tr>
+<td>C102, C104</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>101J, 100pF</td>
+<td>101J, Measured 97.8pF</td>
+</tr>
+<tr>
+<td>C63, C62</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>471, 470pF</td>
+<td>471, broken when removed.</td>
+</tr>
+<tr>
+<td>C64</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>121, 120pF</td>
+<td>121, broken when removed.</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>68, 68pF</td>
+<td>68, Measured 69.0pF</td>
+</tr>
+<tr>
+<td>C70</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>68J, 68pF</td>
+<td>68J, Measured 68.8pF</td>
+</tr>
+<tr>
+<td>C90</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>47J, 47pF</td>
+<td>47J, Measured 48.9pF</td>
+</tr>
+<tr>
+<td>C91</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>151J, 150pF</td>
+<td>151J, Measured 154.7pF</td>
+</tr>
+<tr>
+<td>C92</td>
+<td>Ceramic Disc Capacitor, Green</td>
+<td>2 Pin Disc</td>
+<td>82J, 82pF</td>
+<td>82J, Measured 82.7pF</td>
+</tr>
+<tr>
+<td>C3, C16, C68, C87, C34, C36</td>
+<td>Electrolytic Radial Capacitor, Pink, Polarized.</td>
+<td>2 Pin Radial</td>
+<td>10uF, 16v</td>
+<td>10uF, 16v Measured between 10uF to 10.9 uF</td>
+</tr>
+<tr>
+<td>C106</td>
+<td>Tantalum Capacitor</td>
+<td>2 Pin Disc</td>
+<td>10, 10uF</td>
+<td>10, Measured 10.1uF</td>
+</tr>
+<tr>
+<td>R14, R12, R37, R16, R34, R10, R35, R17, R8</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 Pin Axle</td>
+<td>O,O,R Gold, 3.3k 5%</td>
+<td>Checked, verified to be 3.3k</td>
+</tr>
+<tr>
+<td>R70, R72, R49, R43</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin Axle</td>
+<td>B,BL,O Gold, 10k 5%</td>
+<td>Check, verified to be 10k</td>
+</tr>
+<tr>
+<td>R55, R20, R76, R19,R18</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRY,R Gold, 1.8k 5%</td>
+<td>Check, verified to be 1.8k</td>
+</tr>
+<tr>
+<td>R27, R24</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,BL,Y Gold, 100k 5%</td>
+<td>Check, verified to be 100k</td>
+</tr>
+<tr>
+<td>R64, R61, R39, R78</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,BL,R Gold, 1k 5%</td>
+<td>Check, verified to be 1k</td>
+</tr>
+<tr>
+<td>R41, R40, R42</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>O,W,B Gold, 390R 5%</td>
+<td>Check, verified to be 390</td>
+</tr>
+<tr>
+<td>R71, R77, R69</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,R,O Gold, 22k 5%</td>
+<td>Check verified to be 22k</td>
+</tr>
+<tr>
+<td>N/A</td>
+<td>Power Connector</td>
+<td>4 pin through hole</td>
+<td>custom part</td>
+<td>custom part</td>
+</tr>
+<tr>
+<td>R25, R79, R21, R1</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRN,R Gold, 1.5k 5%</td>
+<td>Check, verified to be 1.5k</td>
+</tr>
+<tr>
+<td>R48</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,Y Gold 470k 5 %</td>
+<td>Check, verified to be 470k</td>
+</tr>
+<tr>
+<td>R26</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,B Gold 470R 5%</td>
+<td>Check, verified to be 470R</td>
+</tr>
+<tr>
+<td>R73</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,R Gold 4.7k 5%</td>
+<td>check, verified to be 4.7k</td>
+</tr>
+<tr>
+<td>R60</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,BL Gold 47R 5%</td>
+<td>Check, verified to be 47R</td>
+</tr>
+<tr>
+<td>R9</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,BL,GRN Gold 1M 5%</td>
+<td>Check, verified to be 1M</td>
+</tr>
+<tr>
+<td>R7</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>W,B,O Gold 91k 5%</td>
+<td>Check, verified to be 91k</td>
+</tr>
+<tr>
+<td>R15</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,V,R Gold 2.7k 5%</td>
+<td>Check, verified to be 2.7k</td>
+</tr>
+<tr>
+<td>R11</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRY,B Gold 180R 5%</td>
+<td>Check, verified to be 180R</td>
+</tr>
+<tr>
+<td>R13</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,B,R Gold 1.1k 5%</td>
+<td>Check, verified to be 1.1k</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,B Gold 820R 5%</td>
+<td>Check, verified to 820R BUT value does not match F1 or H2 version boards, They use 330R</td>
+</tr>
+<tr>
+<td>R6</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,B Gold 820R 5%</td>
+<td>Check, verified to 820R BUT value does not match F1 or H2 version boards, they use 620R</td>
+</tr>
+<tr>
+<td>R67, R65, R62, R23, R22</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,V,B Gold 270R 5%</td>
+<td>Check, verified to be 270R</td>
+</tr>
+<tr>
+<td>U25</td>
+<td>Thick Film Resistor Network</td>
+<td>SIP 8 pin</td>
+<td>22K k27</td>
+<td>Check and lookup, this is a 22k common pin resistor network.</td>
+</tr>
+<tr>
+<td>U26</td>
+<td>Thick Film Resistor Network</td>
+<td>SIP 8 pin</td>
+<td>IAM 2237</td>
+<td>Check and lookup, this is a 22k common pin resistor network. No idea why one is a IAM part and the other isn't. The H2 board has the same two different parts of same value. Maybe tolerance? Wattage?</td>
+</tr>
+<tr>
+<td>Q2, Q3, Q6</td>
+<td>BJT Transistor</td>
+<td>3 pin TO-92</td>
+<td>2N3906 PNP</td>
+<td>Checked</td>
+</tr>
+<tr>
+<td>Q5, Q4</td>
+<td>BJT Transistor</td>
+<td>3 pin TO-92</td>
+<td>2N3904 NPN</td>
+<td>Checked</td>
+</tr>
+<tr>
+<td>CR1, CR2</td>
+<td>Small Signal Diode</td>
+<td>2 pin axle</td>
+<td>1N914 type</td>
+<td>Typical small signal diode. Checked, 1N914 is fine.</td>
+</tr>
+<tr>
+<td>L17, L15, L9</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>Y,R,BL 42 uH</td>
+<td>Check, verified to be 42uH @ 1khz</td>
+</tr>
+<tr>
+<td>L2, L3, L4, L10</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>B,BL,BL 10uH</td>
+<td>Check, verified to be 10uH @ 1khz</td>
+</tr>
+<tr>
+<td>L8, L7</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>B,R,B, 120uH</td>
+<td>Check, verified to be 120 uH</td>
+</tr>
+<tr>
+<td>L14</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>R,V,Y 270,000 uH</td>
+<td>Check, could not verify marked value. 270H seems insane, but the color code is correct and all other inductors check out fine. From online sources 2.7 uH seems to be the value. The measured value, after checking with two LCR meters is 2.7uH. The color code is odd for sure. Final value: 2.7uH</td>
+</tr>
+<tr>
+<td>L5, L6</td>
+<td>Plastic Core Wire wound inductor</td>
+<td>2 pin axle</td>
+<td>No markings</td>
+<td>
+
+LCR Meter values @ 1khz:
+
+1: 11.3 uH
+
+2: 11.9 uH
+</td>
+</tr>
+<tr>
+<td>J5, J6</td>
+<td>DB9</td>
+<td>Right angle Through hole</td>
+<td>DB9</td>
+<td>DB9</td>
+</tr>
+<tr>
+<td>J4</td>
+<td>Solid ribbon cable</td>
+<td>8 pin through hole SIP</td>
+<td>Custom part, metal wires encased in plastic SIP</td>
+<td>Custom part, metal wires encased in plastic SIP</td>
+</tr>
+<tr>
+<td>J1</td>
+<td>Edge Connector</td>
+<td>30 pin DIP</td>
+<td>AMP 532634-1 8227</td>
+<td>AMP 532634-1 8227</td>
+</tr>
+<tr>
+<td>Y1</td>
+<td>Crystal</td>
+<td>2 pin radial</td>
+<td>7.159090 Mhz</td>
+<td>7.159090 Mhz</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>Momentary Switch</td>
+<td>2 pin radial</td>
+<td>no markings, plastic with plunger</td>
+<td>no markings, plastic with plunger</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>DPDT Switch</td>
+<td>6 pin through hole</td>
+<td>uio, 4 Amp 125VAC, .5 amp 125VDC, 1.5 Amp 250VAC</td>
+<td>uio, 4 Amp 125VAC, .5 amp 125VDC, 1.5 Amp 250VAC</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+
+## RF BOARD
+
+<table>
+<tr>
+<th>Designation</th>
+<th>Type</th>
+<th>Package</th>
+<th>Marked/Original Value</th>
+<th>Tested/Update Value</th>
+</tr>
+<tr>
+<td>RF_U1</td>
+<td>IC RF modulator</td>
+<td>DIP-18</td>
+<td>LM1889N</td>
+<td>LM1889N</td>
+</tr>
+<tr>
+<td>RF_VL1</td>
+<td>Variable Coil</td>
+<td>Tin can</td>
+<td>73279 I261 (M41 SUMIDA)</td>
+<td>Searched this device, couldn't find a data sheet but it seems coilcraft is identical. Schematic shows a 82 for a cap(pf?) and then 8 to 16 uH adjustment range. Best I can find is a coilcraft 7M3-123 . Should measure Q and other parameters and see whats going on.</td>
+</tr>
+<tr>
+<td>RF_SW1</td>
+<td>SPDT Switch</td>
+<td>3 pin through hole</td>
+<td>No markings SPDT switch</td>
+<td>No markings SPDT switch</td>
+</tr>
+<tr>
+<td>RF_J1</td>
+<td>RCA Jack</td>
+<td>Through hole</td>
+<td>RCA Jack for RF out</td>
+<td>RCA Jack for RF out</td>
+</tr>
+<tr>
+<td>RF_C13</td>
+<td>Electrolytic Polarized Capactior</td>
+<td>2 pin radial</td>
+<td>10uF 16V</td>
+<td>10uF 16V</td>
+</tr>
+<tr>
+<td>RF_C1</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>102 (1000 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C2, RF_C3, RF_C8</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>V103J (10000 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C4, RF_C5, RF_C7</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>47J (47 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C6, RF_C9</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>82J (82 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C11</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>271J (270 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C10</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>10 (10 pF)</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_C12</td>
+<td>Ceramic Disc Capacitor, green</td>
+<td>2 pin disc</td>
+<td>20J (20 pF) Tan</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_L1</td>
+<td>open wound coil</td>
+<td>2 pin axle</td>
+<td>
+
+6 turn wound air coil (gold)
+
+Calculation: 0.04 uH
+</td>
+<td>
+
+Measures 1.4 uH (betting this is just the leads causing issues, to small to insert directly).
+
+0\.15 inch inside diameter (1/8 th diameter tube used?)
+
+0\.031 inch wire thickness (20 AWG)
+
+Online calculator approximates 0.04 uH to be 5 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+</td>
+</tr>
+<tr>
+<td>RF_L2</td>
+<td>open wound coil</td>
+<td>2 pin axle</td>
+<td>
+
+15 turn wound air coil (green)
+
+Coleco adam schematic says 0.7 uH
+</td>
+<td>
+
+Measures 1.4 uH (betting this is just the leads causing issues, to small to insert directly).
+
+0\.15 inch inside diameter (1/8 th diameter tube used?)
+
+0\.031 inch wire thickness (20 AWG)
+
+Online calculator approximates 0.7 uH to be 13 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted.
+</td>
+</tr>
+<tr>
+<td>RF_L3</td>
+<td>open wound coil</td>
+<td>2 pin axle</td>
+<td>
+
+4 turn wound air coil (red)
+
+Calculation: 0.01 uH
+</td>
+<td>
+
+Measures 1.5 uH (betting this is just the leads causing issues, to small to insert directly).
+
+0\.15 inch inside diameter (1/8 th diameter tube used?)
+
+0\.031 inch wire thickness (20 AWG)
+
+Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+</td>
+</tr>
+<tr>
+<td>RF_D1</td>
+<td>Zener Diode</td>
+<td>2 pin axle</td>
+<td>1N753 ITT</td>
+<td>6.2V 500 mW zener diode</td>
+</tr>
+<tr>
+<td>RF_D2</td>
+<td>Variable Capacitance Diode DO-35</td>
+<td>2 pin axle</td>
+<td>BB 329A ITT</td>
+<td>Variable Capacitance Tuner Diode</td>
+</tr>
+<tr>
+<td>RF_R2, RF_R3, RF_R4</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Br,Bl,R gold 1k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R1, RF_R10</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>O,W,O gold 39k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R5, RF_R6</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>R,Y,Br gold 240R 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R11</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,R gold 4.7k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R12</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRN,O gold 15k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R9</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,R gold 8.2k 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R8</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>GRY,R,B gold 82R 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+<tr>
+<td>RF_R7</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>Y,V,B gold gold 47R 5%</td>
+<td>Checked, value verified.</td>
+</tr>
+</table>
+
+[Go Back to Main Page](Home)

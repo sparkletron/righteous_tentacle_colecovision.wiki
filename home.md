@@ -25,5 +25,6 @@ The goal, is to create a fully functional Colecovision that is identical to the 
 * [Phases](Colecovision-phases)
 * [Tear Down](Tear-down-notes)
 * [Reverse Engineering Notes](reverse-engineering-notes)
-* [Detailed Part Listing](detailed-part-listing)
+* [Detailed Part Listing For Original](detailed-part-listing)
+* [Detailed Part Listing For Orders](detailed-part-listing-for-orders)
 * [Testing and Verification](testing-and-verification)
