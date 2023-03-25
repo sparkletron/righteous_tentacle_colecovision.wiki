@@ -188,7 +188,7 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-micro-F-50V-plusmn-20-\\\\\\\_15270.html
+https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-micro-F-50V-plusmn-20-\\\\\\\\\\\\\\\_15270.html
 </td>
 </tr>
 <tr>
@@ -275,7 +275,7 @@ https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\\\\\\\_15512.html
+https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\\\\\\\\\\\\\\\_15512.html
 </td>
 </tr>
 <tr>
@@ -335,7 +335,7 @@ https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacito
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W332JRC-Jameco-ValuePro-Resistor-Carbon-Film-3-3k-Ohm-1-4-Watt-5-\\\_690988.html
+https://www.jameco.com/z/CF1-4W332JRC-Jameco-ValuePro-Resistor-Carbon-Film-3-3k-Ohm-1-4-Watt-5-\\\\\\\_690988.html
 </td>
 </tr>
 <tr>
@@ -371,7 +371,7 @@ https://www.jameco.com/z/CF1-4W182JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-8K-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W104JRC-Jameco-ValuePro-Resistor-Carbon-Film-100k-Ohm-1-4-Watt-5-\\\_691340.html
+https://www.jameco.com/z/CF1-4W104JRC-Jameco-ValuePro-Resistor-Carbon-Film-100k-Ohm-1-4-Watt-5-\\\\\\\_691340.html
 </td>
 </tr>
 <tr>
@@ -383,7 +383,7 @@ https://www.jameco.com/z/CF1-4W104JRC-Jameco-ValuePro-Resistor-Carbon-Film-100k-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W102JRC-Jameco-ValuePro-Resistor-Carbon-Film-1k-Ohm-1-4-Watt-5-\\\_690865.html
+https://www.jameco.com/z/CF1-4W102JRC-Jameco-ValuePro-Resistor-Carbon-Film-1k-Ohm-1-4-Watt-5-\\\\\\\_690865.html
 </td>
 </tr>
 <tr>
@@ -407,7 +407,7 @@ https://www.jameco.com/z/CF1-4W391JRC-Jameco-ValuePro-Resistor-Carbon-Film-390-O
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-Ohm-1-4-Watt-5-\\\_691180.html
+https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-Ohm-1-4-Watt-5-\\\\\\\_691180.html
 </td>
 </tr>
 <tr>
@@ -419,7 +419,7 @@ https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-O
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W152JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-5k-Ohm-1-4-Watt-5-\\\_690902.html
+https://www.jameco.com/z/CF1-4W152JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-5k-Ohm-1-4-Watt-5-\\\\\\\_690902.html
 </td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@ https://www.jameco.com/z/CF1-4W152JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-5k-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W474JRC-Jameco-ValuePro-Resistor-Carbon-Film-470k-Ohm-1-4-Watt-5-\\\_691500.html
+https://www.jameco.com/z/CF1-4W474JRC-Jameco-ValuePro-Resistor-Carbon-Film-470k-Ohm-1-4-Watt-5-\\\\\\\_691500.html
 </td>
 </tr>
 <tr>
@@ -443,7 +443,7 @@ https://www.jameco.com/z/CF1-4W474JRC-Jameco-ValuePro-Resistor-Carbon-Film-470k-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W471JRC-Jameco-ValuePro-Resistor-Carbon-Film-470-Ohm-1-4-Watt-5-\\\_690785.html
+https://www.jameco.com/z/CF1-4W471JRC-Jameco-ValuePro-Resistor-Carbon-Film-470-Ohm-1-4-Watt-5-\\\\\\\_690785.html
 </td>
 </tr>
 <tr>
@@ -455,7 +455,7 @@ https://www.jameco.com/z/CF1-4W471JRC-Jameco-ValuePro-Resistor-Carbon-Film-470-O
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\\\_691024.html
+https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\\\\\\\_691024.html
 </td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@ https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\\\_691024.html
+https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\\\\\\\_691024.html
 </td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@ https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W105JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-0M-Ohm-1-4-Watt-5-\\\_691585.html
+https://www.jameco.com/z/CF1-4W105JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-0M-Ohm-1-4-Watt-5-\\\\\\\_691585.html
 </td>
 </tr>
 <tr>
@@ -491,7 +491,7 @@ https://www.jameco.com/z/CF1-4W105JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-0M-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W913JRC-Jameco-ValuePro-Resistor-Carbon-Film-91K-Ohm-1-4-Watt-5-\\\_691331.html
+https://www.jameco.com/z/CF1-4W913JRC-Jameco-ValuePro-Resistor-Carbon-Film-91K-Ohm-1-4-Watt-5-\\\\\\\_691331.html
 </td>
 </tr>
 <tr>
@@ -503,7 +503,7 @@ https://www.jameco.com/z/CF1-4W913JRC-Jameco-ValuePro-Resistor-Carbon-Film-91K-O
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W272JRC-Jameco-ValuePro-Resistor-Carbon-Film-2-7k-Ohm-1-4-Watt-5-\\\_690961.html
+https://www.jameco.com/z/CF1-4W272JRC-Jameco-ValuePro-Resistor-Carbon-Film-2-7k-Ohm-1-4-Watt-5-\\\\\\\_690961.html
 </td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@ https://www.jameco.com/z/CF1-4W272JRC-Jameco-ValuePro-Resistor-Carbon-Film-2-7k-
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-Ohm-1-4-Watt-5-\\\_691180.html
+https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-Ohm-1-4-Watt-5-\\\\\\\_691180.html
 </td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@ https://www.jameco.com/z/CF1-4W821JRC-Jameco-ValuePro-Resistor-Carbon-Film-820-O
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W271JRC-Jameco-ValuePro-Resistor-Carbon-Film-270-Ohm-1-4-Watt-5-\\\_690726.html
+https://www.jameco.com/z/CF1-4W271JRC-Jameco-ValuePro-Resistor-Carbon-Film-270-Ohm-1-4-Watt-5-\\\\\\\_690726.html
 </td>
 </tr>
 <tr>
@@ -575,7 +575,7 @@ https://www.mouser.com/ProductDetail/Bourns/4608X-101-223LF?qs=EFWIAreJVABC3BTBP
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/2N3906-Major-Brands-Transistor-2N3906-PNP-SIL-General-Purpose-TO-92-bulk-\_178618.html
+https://www.jameco.com/z/2N3906-Major-Brands-Transistor-2N3906-PNP-SIL-General-Purpose-TO-92-bulk-\\\_178618.html
 </td>
 </tr>
 <tr>
@@ -587,7 +587,7 @@ https://www.jameco.com/z/2N3906-Major-Brands-Transistor-2N3906-PNP-SIL-General-P
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/2N3904-Major-Brands-Transistor-2N3904-NPN-General-Purpose-bulk-\_38359.html
+https://www.jameco.com/z/2N3904-Major-Brands-Transistor-2N3904-NPN-General-Purpose-bulk-\\\_38359.html
 </td>
 </tr>
 <tr>
@@ -770,6 +770,12 @@ https://www.mouser.com/ProductDetail/523-T3359-100
 <th>Package</th>
 <th>Marked/Original Value</th>
 <th>Tested/Update Value</th>
+<th>
+
+</th>
+<th>
+
+</th>
 </tr>
 <tr>
 <td>RF_U1</td>
@@ -777,83 +783,175 @@ https://www.mouser.com/ProductDetail/523-T3359-100
 <td>DIP-18</td>
 <td>LM1889N</td>
 <td>LM1889N</td>
+<td>ebay</td>
+<td>
+
+www.ebay.com
+</td>
 </tr>
 <tr>
 <td>RF_VL1</td>
 <td>Variable Coil</td>
 <td>Tin can</td>
 <td>73279 I261 (M41 SUMIDA)</td>
-<td>Searched this device, couldn't find a data sheet but it seems coilcraft is identical. Schematic shows a 82 for a cap(pf?) and then 8 to 16 uH adjustment range. Best I can find is a coilcraft 7M3-123 . Should measure Q and other parameters and see whats going on.</td>
+<td>Coil Craft test coils purchased, need to test</td>
+<td>
+
+</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>RF_SW1</td>
 <td>SPDT Switch</td>
 <td>3 pin through hole</td>
 <td>No markings SPDT switch</td>
-<td>No markings SPDT switch</td>
+<td>OS102011MA1QN1</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?langId=-1&storeId=10001&catalogId=10001&productId=588220
+</td>
 </tr>
 <tr>
 <td>RF_J1</td>
 <td>RCA Jack</td>
 <td>Through hole</td>
 <td>RCA Jack for RF out</td>
-<td>RCA Jack for RF out</td>
+<td>
+
+<span dir="">RCJ-041</span>
+</td>
+<td>Mouser</td>
+<td>
+
+https://www.mouser.com/ProductDetail/CUI-Devices/RCJ-041?qs=WyjlAZoYn52BTmz2mkbjnQ%3D%3D
+</td>
 </tr>
 <tr>
 <td>RF_C13</td>
 <td>Electrolytic Polarized Capactior</td>
 <td>2 pin radial</td>
 <td>10uF 16V</td>
-<td>10uF 16V</td>
+<td>
+
+<div>TM10/16</div></td>
+<td>
+
+<div>Jameco</div></td>
+<td>
+
+<div>
+
+https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacitor_94060.html
+
+</div></td>
 </tr>
 <tr>
 <td>RF_C1</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>102 (1000 pF)</td>
-<td>Checked, value verified.</td>
+<td>DC.001</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/DC-001-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-001uF-50V-plusmn20-37_15190.html
+</td>
 </tr>
 <tr>
 <td>RF_C2, RF_C3, RF_C8</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>V103J (10000 pF)</td>
-<td>Checked, value verified.</td>
+<td>
+
+<div>DC0.01/50</div></td>
+<td>
+
+<div>Jameco</div></td>
+<td>
+
+<div>
+
+https://www.jameco.com/z/DC-01-50-James-Electronics-Ceramic-Disc-Capacitor-0-01uF-50-VDC-20-80-6mm-Body-Diameter_2301271.html
+
+</div></td>
 </tr>
 <tr>
 <td>RF_C4, RF_C5, RF_C7</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>47J (47 pF)</td>
-<td>Checked, value verified.</td>
+<td>
+
+<div>DC47</div></td>
+<td>
+
+<div>Jameco</div></td>
+<td>
+
+<div>
+
+https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\\\\\\\\\\\\\\\_15512.html
+
+</div></td>
 </tr>
 <tr>
 <td>RF_C6, RF_C9</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>82J (82 pF)</td>
-<td>Checked, value verified.</td>
+<td>
+
+<div>562R10TSQ82</div></td>
+<td>
+
+<div>Mouser</div></td>
+<td>
+
+<div>
+
+https://www.mouser.com/ProductDetail/Vishay/562R10TSQ82?qs=EsFwWZAkQ9evd68%252B4151DQ%3D%3D
+
+</div></td>
 </tr>
 <tr>
 <td>RF_C11</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>271J (270 pF)</td>
-<td>Checked, value verified.</td>
+<td>DC270</td>
+<td>Mouser</td>
+<td>
+
+https://www.jameco.com/z/DC270-James-Electronics-Ceramic-Disc-Capacitor-270pF-50-VDC-10-4mm-Body-Diameter_2301975.html
+</td>
 </tr>
 <tr>
 <td>RF_C10</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>10 (10 pF)</td>
-<td>Checked, value verified.</td>
+<td>DC10/50</td>
+<td>Mouser</td>
+<td>
+
+https://www.jameco.com/z/DC10-50-Jameco-ValuePro-10pF-Ceramic-Disc-Capacitor-50V-plusmn-10-\_15333.html
+</td>
 </tr>
 <tr>
 <td>RF_C12</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>20J (20 pF) Tan</td>
-<td>Checked, value verified.</td>
+<td>DC20</td>
+<td>Mouser</td>
+<td>
+
+https://www.jameco.com/z/DC20-James-Electronics-Ceramic-Disc-Capacitor-20pF-50-VDC-20-5mm-Body-Diameter_2301479.html
+</td>
 </tr>
 <tr>
 <td>RF_L1</td>
@@ -874,6 +972,16 @@ Measures 1.4 uH (betting this is just the leads causing issues, to small to inse
 0\.031 inch wire thickness (20 AWG)
 
 Online calculator approximates 0.04 uH to be 5 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+</td>
+<td>
+
+Home Made,
+
+Jameco
+</td>
+<td>
+
+https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098398.html
 </td>
 </tr>
 <tr>
@@ -896,6 +1004,11 @@ Measures 1.4 uH (betting this is just the leads causing issues, to small to inse
 
 Online calculator approximates 0.7 uH to be 13 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted.
 </td>
+<td>Home Made, Jameco</td>
+<td>
+
+https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098398.html
+</td>
 </tr>
 <tr>
 <td>RF_L3</td>
@@ -917,13 +1030,23 @@ Measures 1.5 uH (betting this is just the leads causing issues, to small to inse
 
 Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
 </td>
+<td>Home Made, Jameco</td>
+<td>
+
+https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098398.html
+</td>
 </tr>
 <tr>
 <td>RF_D1</td>
 <td>Zener Diode</td>
 <td>2 pin axle</td>
 <td>1N753 ITT</td>
-<td>6.2V 500 mW zener diode</td>
+<td>1N753A-1</td>
+<td>Mouser</td>
+<td>
+
+https://www.mouser.com/ProductDetail/Microchip-Technology/1N753A-1?qs=sGAEpiMZZMtbRapU8LlZD%252BA5DEGXpsCF9Dmnrj3V4vjWjLaDHZzELg%3D%3D
+</td>
 </tr>
 <tr>
 <td>RF_D2</td>
@@ -931,62 +1054,113 @@ Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be cl
 <td>2 pin axle</td>
 <td>BB 329A ITT</td>
 <td>Variable Capacitance Tuner Diode</td>
+<td>ebay</td>
+<td>
+
+www.ebay.com
+</td>
 </tr>
 <tr>
 <td>RF_R2, RF_R3, RF_R4</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Br,Bl,R gold 1k 5%</td>
-<td>Checked, value verified.</td>
+<td>
+
+<span dir="">CF1/4W102JRC</span>
+</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W102JRC-Jameco-ValuePro-Resistor-Carbon-Film-1k-Ohm-1-4-Watt-5-\_690865.html
+</td>
 </tr>
 <tr>
 <td>RF_R1, RF_R10</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>O,W,O gold 39k 5%</td>
-<td>Checked, value verified.</td>
+<td>
+
+<span dir="">CF1/4W393JRC</span>
+</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W393JRC-Jameco-ValuePro-Resistor-Carbon-Film-39k-Ohm-1-4-Watt-5-\_691243.html
+</td>
 </tr>
 <tr>
 <td>RF_R5, RF_R6</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>R,Y,Br gold 240R 5%</td>
-<td>Checked, value verified.</td>
+<td>CF1/4W241JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W241JRC-Jameco-ValuePro-Resistor-Carbon-Film-240-Ohm-1-4-Watt-5-\_690718.html
+</td>
 </tr>
 <tr>
 <td>RF_R11</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Y,V,R gold 4.7k 5%</td>
-<td>Checked, value verified.</td>
+<td>CF1/4W472JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\_691024.html
+</td>
 </tr>
 <tr>
 <td>RF_R12</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRN,O gold 15k 5%</td>
-<td>Checked, value verified.</td>
+<td>CF1/4W153JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W153JRC-Jameco-ValuePro-Resistor-Carbon-Film-15k-Ohm-1-4-Watt-5-\_691147.html
+</td>
 </tr>
 <tr>
 <td>RF_R9</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>GRY,R,R gold 8.2k 5%</td>
-<td>Checked, value verified.</td>
+<td>CF1/4W822JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W822JRC-Jameco-ValuePro-Resistor-Carbon-Film-8-2k-Ohm-1-4-Watt-5-\_691083.html
+</td>
 </tr>
 <tr>
 <td>RF_R8</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>GRY,R,B gold 82R 5%</td>
-<td>Checked, value verified.</td>
+<td>CF1/4W823JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W823JRC-Jameco-ValuePro-Resistor-Carbon-Film-82K-Ohm-5-1-4-Watt_691323.html
+</td>
 </tr>
 <tr>
 <td>RF_R7</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Y,V,B gold gold 47R 5%</td>
-<td>Checked, value verified.</td>
+<td>CF1/4W472JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\_691024.html
+</td>
 </tr>
 </table>
 
