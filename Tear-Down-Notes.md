@@ -9,6 +9,7 @@ This is not a step by step on how to do this. Its just my notes on the big stuff
 The methods are pretty conventional for this tear down. The enclosure is a plastic that is held together by screws. The PCB is mounted with screws and RF shielding. PCB is a double layer board of decent density.
 
 ### Overall
+![GU 640 scale](https://user-images.githubusercontent.com/3502462/227730934-ef2bf7f7-bf69-40fd-8839-e984f29aa3f9.jpg)
 
 <img src="pics/control_unit/IMG_20221109_202942104_HDR.jpg" width="50%" height="50%">
 
