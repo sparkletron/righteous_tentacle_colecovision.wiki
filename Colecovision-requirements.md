@@ -43,11 +43,12 @@ Each Phase and requirement is tied to an issue. Click on the issue number to see
   5. <span dir="">Verify with </span>other sources from online. #24
 - Phase 6 - <span dir="">Build LSI console</span>
   1. Create PCB based on original, that fit original case. #25 
-  3. Create <span dir="">3D printed enclosure</span> without trays. #26
-  4. Use a modern SMPS and design it as a external block with the same connector. #27
+  2. Populate PCB with components. #40
+  3. Use a modern SMPS and design it as a external block with the same connector. #27
      - Design decision: buy premade or 3D print and create. Needs research.
-  5. <span dir="">100% compatible with the original Colecovision and its accessories. </span> #28
-  6. <span dir="">Must meet or exceed original design in reliability.</span> #28
+  4. <span dir="">100% compatible with the original Colecovision and its accessories. </span> #28
+  5. <span dir="">Must meet or exceed original design in reliability.</span> #28
+  6. Create 3D printed enclosure without trays. #26
 - Phase 7 - Testing
   1. Test fit PCB to 3D printer case #29
   2. Test fit PCB to original case #30
