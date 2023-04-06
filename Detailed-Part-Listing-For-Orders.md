@@ -543,7 +543,7 @@ https://www.jameco.com/z/CF1-4W821JRC-Jameco-ValuePro-Resistor-Carbon-Film-820-O
 </td>
 </tr>
 <tr>
-<td>R67, R65, R62, R23, R22</td>
+<td>R67, R65, R62</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>R,V,B Gold 270R 5%</td>
