@@ -807,13 +807,13 @@ www.ebay.com
 <td>RF_VL1</td>
 <td>Variable Coil</td>
 <td>Tin can</td>
-<td>73279 I261 (M41 SUMIDA)</td>
-<td>Coil Craft test coils purchased, need to test</td>
+<td>73279 I261 (M41 SUMIDA) (8 to 16 uh per ADAM schematic, and tests with LCR)</td>
+<td>SLOT TEN-5-07</td>
 <td>
-
+Coilcraft Direct
 </td>
 <td>
-
+https://www.coilcraft.com/en-us/products/rf/tunable-rf-inductors/vertical-mount/slot10/slot-ten-5-07/
 </td>
 </tr>
 <tr>
