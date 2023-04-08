@@ -813,6 +813,7 @@ www.ebay.com
 Coilcraft Direct
 </td>
 <td>
+
 https://www.coilcraft.com/en-us/products/rf/tunable-rf-inductors/vertical-mount/slot10/slot-ten-5-07/
 </td>
 </tr>
