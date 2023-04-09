@@ -1109,12 +1109,12 @@ https://www.jameco.com/z/CF1-4W393JRC-Jameco-ValuePro-Resistor-Carbon-Film-39k-O
 <td>RF_R5, RF_R6</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
-<td>R,V,Br gold 270R 5%</td>
-<td>CF1/4W271JRC</td>
+<td>R,Y,Br gold 240R 5%</td>
+<td>CF1/4W241JRC</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/CF1-4W271JRC-Jameco-ValuePro-Resistor-Carbon-Film-270-Ohm-1-4-Watt-5-_690726.html
+https://www.jameco.com/z/CF1-4W241JRC-Jameco-Valuepro-Resistor-Carbon-Film-240-Ohm-1-4-Watt-5-_690718.html
 </td>
 </tr>
 <tr>

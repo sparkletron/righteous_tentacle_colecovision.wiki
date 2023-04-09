@@ -680,7 +680,7 @@ Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be cl
 <td>RF_R5, RF_R6</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
-<td>R,V,Br gold 270R 5%</td>
+<td>R,Y,Br gold 240R 5%</td>
 <td>Checked, value verified.</td>
 </tr>
 <tr>
