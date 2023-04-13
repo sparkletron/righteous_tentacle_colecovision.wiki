@@ -822,11 +822,11 @@ https://www.coilcraft.com/en-us/products/rf/tunable-rf-inductors/vertical-mount/
 <td>SPDT Switch</td>
 <td>3 pin through hole</td>
 <td>No markings SPDT switch</td>
-<td>OS102011MA1QN1</td>
-<td>Jameco</td>
+<td>1101M2S3AQE2</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?langId=-1&storeId=10001&catalogId=10001&productId=588220
+https://www.mouser.com/ProductDetail/CK/1101M2S3AQE2?qs=XK7TQRbusgUqE8cJ4UzU5w%3D%3D&gclid=CjwKCAjw0N6hBhAUEiwAXab-TQrHP5VGYP17RanXsjLjN-aap7_vZx9uO2aci5jw11lRRh-_Dp72CRoCdz4QAvD_BwE
 </td>
 </tr>
 <tr>

@@ -413,8 +413,8 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>L14</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
-<td>R,V,Y 270,000 uH</td>
-<td>Check, could not verify marked value. 270H seems insane, but the color code is correct and all other inductors check out fine. From online sources 2.7 uH seems to be the value. The measured value, after checking with two LCR meters is 2.7uH. The color code is odd for sure. Final value: 2.7uH</td>
+<td>R,V,G 2.7 uH</td>
+<td>Check, could not verify marked value. 270H seems insane (future self, the color is gold not yellow... worst gold paint ever), but the color code is correct and all other inductors check out fine. From online sources 2.7 uH seems to be the value. The measured value, after checking with two LCR meters is 2.7uH. The color code is odd for sure. Final value: 2.7uH</td>
 </tr>
 <tr>
 <td>L5, L6</td>
