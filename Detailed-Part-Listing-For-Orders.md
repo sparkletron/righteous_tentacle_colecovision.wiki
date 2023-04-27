@@ -294,12 +294,12 @@ https://www.jameco.com/z/DC150-50-Y5P-James-Electronics-Ceramic-Disc-Capacitor-1
 <td>C92</td>
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
-<td>82J, 82pF</td>
-<td>562R10TSQ82</td>
+<td>68J, 68pF</td>
+<td>562R10TSQ68</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/Vishay/562R10TSQ82?qs=EsFwWZAkQ9evd68%252B4151DQ%3D%3D
+https://www.mouser.com/ProductDetail/Vishay/562R10TSQ68?qs=FAS%2FrBDbYd7bcZuZCpWvCQ%3D%3D
 </td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@ https://www.jameco.com/z/1N914TR-Major-Brands-Diode-1N914-Switching-100V-75mA-10
 <td>L17, L15, L9</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
-<td>Y,R,BL 42 uH</td>
+<td>39 uH</td>
 <td>B78108S1393K</td>
 <td>Mouser</td>
 <td>
@@ -656,7 +656,7 @@ https://www.mouser.com/ProductDetail/EPCOS-TDK/B78108S1124J?qs=v4Mlc8l4PHnAHBTyy
 <td>L14</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
-<td>R,V,Y 270,000 uH</td>
+<td>2.2 uH</td>
 <td>B78108S1222K009</td>
 <td>Mouser</td>
 <td>
