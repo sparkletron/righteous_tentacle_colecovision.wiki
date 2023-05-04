@@ -760,8 +760,8 @@ https://www.mouser.com/ProductDetail/523-T3359-100
 <td>Heatsink</td>
 <td>DIP-40</td>
 <td>TMS9928 Heatsink</td>
-<td>N/A</td>
-<td>www.ebay.com</td>
+<td>50x11x5mm</td>
+<td>ebay</td>
 <td>
 
 https://www.ebay.com/itm/115703343897?var=415748990545
