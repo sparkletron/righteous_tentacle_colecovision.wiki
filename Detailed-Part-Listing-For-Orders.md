@@ -605,7 +605,7 @@ https://www.jameco.com/z/1N914TR-Major-Brands-Diode-1N914-Switching-100V-75mA-10
 <td>L17, L15, L9</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
-<td>39 uH</td>
+<td>42 uH</td>
 <td>78F390J-RC</td>
 <td>Mouser</td>
 <td>
@@ -753,6 +753,18 @@ https://www.mouser.com/ProductDetail/629-GF-626-0061
 <td>
 
 https://www.mouser.com/ProductDetail/523-T3359-100
+</td>
+</tr>
+<tr>
+<td>N/A</td>
+<td>Heatsink</td>
+<td>DIP-40</td>
+<td>TMS9928 Heatsink</td>
+<td>N/A</td>
+<td>www.ebay.com</td>
+<td>
+
+https://www.ebay.com/itm/115703343897?var=415748990545
 </td>
 </tr>
 </table>
