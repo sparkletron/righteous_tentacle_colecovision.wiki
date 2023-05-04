@@ -45,7 +45,7 @@ Each Phase and requirement is tied to an issue. Click on the issue number to see
   1. Create PCB based on original, that fit original case. #25 
   2. Populate PCB with components. #40
   3. Use a modern SMPS and design it as a external block with the same connector. #27
-     - Design decision: buy premade or 3D print and create. Needs research.
+     - Design decision: buy premade or 3D print and create. Needs research. (mean well premade)
   4. <span dir="">100% compatible with the original Colecovision and its accessories. </span> #28
   5. <span dir="">Must meet or exceed original design in reliability.</span> #28
   6. Create 3D printed enclosure without trays. #26
@@ -57,12 +57,9 @@ Each Phase and requirement is tied to an issue. Click on the issue number to see
   5. Test complete system for functionality #33
   6. Check system fitment vs original. #34
 - Phase 8 - Document
-  1. Create User Manual #36
-  2. Check and document digital logic. #35
-  3. Check and document Analog signal paths #37
-  4. Create Build Manual #15
-  5. Create Wiki to contain all manuals #38
-  6. Clean up progress wiki. #39
+  1. Check and document digital logic. #35
+  2. Check and document Analog signal paths #37
+  3. Clean up project wiki. #39
 
 [Go Back to Main Page](Home)
 

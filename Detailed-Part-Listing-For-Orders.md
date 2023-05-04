@@ -682,7 +682,7 @@ https://www.mouser.com/ProductDetail/Amphenol-Commercial-Products/L717SDE09PA4CH
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/account/orders/detail?qs=Sn2QTPuoay%252BUEfD1VQ4ZfBfaKQ39AQn4QyVPqA1XBbE%3d
+https://www.mouser.com/ProductDetail/575-641593
 </td>
 </tr>
 <tr>
@@ -1123,6 +1123,18 @@ https://www.jameco.com/z/CF1-4W823JRC-Jameco-ValuePro-Resistor-Carbon-Film-82K-O
 <td>
 
 https://www.jameco.com/z/CF1-4W472JRC-Jameco-ValuePro-Resistor-Carbon-Film-4-7k-Ohm-1-4-Watt-5-\_691024.html
+</td>
+</tr>
+<tr>
+<td>J4B</td>
+<td>Solid ribbon cable</td>
+<td>8 pin through hole SIP</td>
+<td>Custom part, metal wires encased in plastic SIP</td>
+<td>D01-9972042-JVP</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/D01-9972042-JVP-Jameco-ValuePro-20-Pin-SIPP-Socket-Machine-Tooled-Pins-Breakaway_2289607.html
 </td>
 </tr>
 </table>
