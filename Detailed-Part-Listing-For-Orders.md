@@ -107,11 +107,11 @@ https://www.jameco.com/z/74HC4066-Major-Brands-IC-74HC4066-Quad-Bidirectional-An
 <td>IC 3 line to 8 line decoder</td>
 <td>DIP-16</td>
 <td>SN74LS138N</td>
-<td>74HC138</td>
+<td>74HCT138</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC138-Major-Brands-IC-74HC138-3-to-8-LINE-DECODER-DEMULTIPLEXER_45330.html
+https://www.jameco.com/z/74HCT138-Major-Brands-IC-74HCT138-3-to-8-DECODER-DEMULTIPLEXER_44927.html
 </td>
 </tr>
 <tr>
@@ -119,11 +119,11 @@ https://www.jameco.com/z/74HC138-Major-Brands-IC-74HC138-3-to-8-LINE-DECODER-DEM
 <td>IC Dual D Flip Flop</td>
 <td>DIP-14</td>
 <td>74LS74AN</td>
-<td>74HC74</td>
+<td>74HCT74</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC74-Major-Brands-IC-74HC74-DUAL-D-TYPE-FLIP-FLOP_46130.html
+https://www.jameco.com/z/74HCT74-Major-Brands-IC-74HCT74-DUAL-D-TYPE-FLIP-FLOP_45137.html
 </td>
 </tr>
 <tr>
@@ -131,11 +131,11 @@ https://www.jameco.com/z/74HC74-Major-Brands-IC-74HC74-DUAL-D-TYPE-FLIP-FLOP_461
 <td>IC Hex Inverting Gates</td>
 <td>DIP-14</td>
 <td>74LS04N</td>
-<td>74HC04</td>
+<td>74LS04</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC04-Major-Brands-IC-74HC04-Hex-Inverter_45209.html
+https://www.jameco.com/z/74LS04-Major-Brands-IC-74LS04-Hex-Inverter_46316.html
 </td>
 </tr>
 <tr>
@@ -143,11 +143,11 @@ https://www.jameco.com/z/74HC04-Major-Brands-IC-74HC04-Hex-Inverter_45209.html
 <td>IC Hex inverters with open-collector outputs</td>
 <td>DIP-14</td>
 <td>74LS05N</td>
-<td>74HC05</td>
+<td>74LS05</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC05-Major-Brands-IC-74HC05-CMOS-Hex-Inverter_88081.html
+https://www.jameco.com/z/74LS05-Major-Brands-IC-74LS05-HEX-INVERTER-Open-Collector_46341.html
 </td>
 </tr>
 <tr>
@@ -155,11 +155,11 @@ https://www.jameco.com/z/74HC05-Major-Brands-IC-74HC05-CMOS-Hex-Inverter_88081.h
 <td>IC Quad 2-input NAND gate</td>
 <td>DIP-14</td>
 <td>DM74LS00N</td>
-<td>74HC00</td>
+<td>74HCT00</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC00-Major-Brands-IC-74HC00-QUAD-2-INPUT-NAND-GATE_45161.html
+https://www.jameco.com/z/74HCT00-Major-Brands-IC-74HCT00-QUAD-2-INPUT-POSITIVE-NAND-GATE_44871.html
 </td>
 </tr>
 <tr>
@@ -167,11 +167,11 @@ https://www.jameco.com/z/74HC00-Major-Brands-IC-74HC00-QUAD-2-INPUT-NAND-GATE_45
 <td>IC octal buffers and line drivers with 3 state outputs</td>
 <td>DIP-20</td>
 <td>74LS541N</td>
-<td>74HC541</td>
+<td>74LS541</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC541-Major-Brands-IC-74HC541-Tri-State-Octal-Buffer-line-Driver_46050.html
+https://www.jameco.com/z/74LS541-Major-Brands-IC-74LS541-Tri-State-Octal-Buffer-Line-Driver_47870.html
 </td>
 </tr>
 <tr>
@@ -184,11 +184,11 @@ Note: C66, C67 is this type of cap even though it shows a polarized type.
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>X104Z, 100,000pF (100nF)</td>
-<td>DC0.1/50-7</td>
-<td>Jameco</td>
+<td>FG28X7S2A104KRT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-micro-F-50V-plusmn-20-\\\\\\\\\\\\\\\_15270.html
+https://www.mouser.com/ProductDetail/TDK/FG28X7S2A104KRT06?qs=qf2ddTMq67XZMei7wKV0RA%3D%3D
 </td>
 </tr>
 <tr>
@@ -196,11 +196,11 @@ https://www.jameco.com/z/DC-1-50-7-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-1-mi
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>V103J, 10,000pF (10nF)</td>
-<td>DC0.01/50</td>
-<td>Jameco</td>
+<td>FG28X7R1H103KNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC-01-50-James-Electronics-Ceramic-Disc-Capacitor-0-01uF-50-VDC-20-80-6mm-Body-Diameter_2301271.html
+https://www.mouser.com/ProductDetail/TDK/FG28X7R1H103KNT06?qs=qf2ddTMq67XiPcJGpX8wgQ%3D%3D
 </td>
 </tr>
 <tr>
@@ -208,11 +208,11 @@ https://www.jameco.com/z/DC-01-50-James-Electronics-Ceramic-Disc-Capacitor-0-01u
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>X473M, 47,000pF (47nF)</td>
-<td>DC0.047/50</td>
-<td>Jameco</td>
+<td>FG28X7R1H473KNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC-047-50-Jameco-ValuePro-0-047uF-47nF-50V-plusmn-20-Ceramic-Disc-Capacitor_2289847.html
+https://www.mouser.com/ProductDetail/TDK/FG28X7R1H473KNT06?qs=qf2ddTMq67WLWl2n7JmAlA%3D%3D
 </td>
 </tr>
 <tr>
@@ -220,11 +220,11 @@ https://www.jameco.com/z/DC-047-50-Jameco-ValuePro-0-047uF-47nF-50V-plusmn-20-Ce
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>101J, 100pF</td>
-<td>DC100/50</td>
-<td>Jameco</td>
+<td>FG28C0G1H101JNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC100-50-James-Electronics-Ceramic-Disc-Capacitor-100pF-50-VDC-5-5mm-Body-Diameter_2300855.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G1H101JNT06?qs=qf2ddTMq67XiH1kjC%2FR9bw%3D%3D
 </td>
 </tr>
 <tr>
@@ -232,11 +232,11 @@ https://www.jameco.com/z/DC100-50-James-Electronics-Ceramic-Disc-Capacitor-100pF
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>471, 470pF</td>
-<td>DC470/50</td>
-<td>Jameco</td>
+<td>FG28C0G2E471JNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF-50-VDC-10-5mm-Body-Diameter_2301991.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G2E471JNT06?qs=qf2ddTMq67UcpU32mzbR%252Bw%3D%3D
 </td>
 </tr>
 <tr>
@@ -244,26 +244,23 @@ https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>121, 120pF</td>
-<td>
-
-<span dir="">562R10TST12</span>
-</td>
+<td>FG28C0G2E121JNT06</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/Vishay-Cera-Mite/562R10TST12?qs=CUrzGPZI%252BtKUxjMvT0Hw1Q%3D%3D
+https://www.mouser.com/ProductDetail/TDK/FG28C0G2E121JNT06?qs=icAhCOE9Tbj65R2veRDg7g%3D%3D
 </td>
 </tr>
 <tr>
-<td>C4, C70</td>
+<td>C4, C70, C92</td>
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>68, 68pF</td>
-<td>DC68</td>
-<td>Jameco</td>
+<td>FG28C0G2A680JNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF-50-VDC-10-5mm-Body-Diameter_2301991.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G2A680JNT06?qs=icAhCOE9TbimmoDtIyimuA%3D%3D
 </td>
 </tr>
 <tr>
@@ -271,11 +268,11 @@ https://www.jameco.com/z/DC470-50-James-Electronics-Ceramic-Disc-Capacitor-470pF
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>47J, 47pF</td>
-<td>DC47</td>
-<td>Jameco</td>
+<td>FG28C0G2A470JNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\\\\\\\\\\\\\\\_15512.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G2A470JNT06?qs=icAhCOE9TbjoBT0rP6nRqQ%3D%3D
 </td>
 </tr>
 <tr>
@@ -283,23 +280,11 @@ https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
 <td>151J, 150pF</td>
-<td>DC150/50-Y5P</td>
-<td>Jameco</td>
-<td>
-
-https://www.jameco.com/z/DC150-50-Y5P-James-Electronics-Ceramic-Disc-Capacitor-150pf-50-VDC-10-6mm-Body-Diameter_2301743.html
-</td>
-</tr>
-<tr>
-<td>C92</td>
-<td>Ceramic Disc Capacitor, Green</td>
-<td>2 Pin Disc</td>
-<td>68J, 68pF</td>
-<td>562R10TSQ68</td>
+<td>FG28C0G1H151JNT06</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/Vishay/562R10TSQ68?qs=FAS%2FrBDbYd7bcZuZCpWvCQ%3D%3D
+https://www.mouser.com/ProductDetail/TDK/FG28C0G1H151JNT06?qs=qf2ddTMq67V3liyiLYKbgQ%3D%3D
 </td>
 </tr>
 <tr>
@@ -307,11 +292,11 @@ https://www.mouser.com/ProductDetail/Vishay/562R10TSQ68?qs=FAS%2FrBDbYd7bcZuZCpW
 <td>Electrolytic Radial Capacitor, Pink, Polarized.</td>
 <td>2 Pin Radial</td>
 <td>10uF, 16v</td>
-<td>RB10/16-R</td>
-<td>Jameco</td>
+<td>ECA-1HHG100I</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/RB10-16-R-Jameco-ValuePro-Capacitor-Radial-10-uF-16VDC-20-105C-5x11x2mm_330692.html
+https://www.mouser.com/ProductDetail/667-ECA-1HHG100I
 </td>
 </tr>
 <tr>
@@ -319,11 +304,11 @@ https://www.jameco.com/z/RB10-16-R-Jameco-ValuePro-Capacitor-Radial-10-uF-16VDC-
 <td>Tantalum Capacitor</td>
 <td>2 Pin Disc</td>
 <td>10, 10uF</td>
-<td>TM10/16</td>
-<td>Jameco</td>
+<td>T356E106K025AT7301</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacitor_94060.html
+https://www.mouser.com/ProductDetail/KEMET/T356E106K025AT7301?qs=U4Vt3EjA%252BHb13q0szQT2Qg%3D%3D
 </td>
 </tr>
 <tr>
@@ -621,11 +606,11 @@ https://www.jameco.com/z/1N914TR-Major-Brands-Diode-1N914-Switching-100V-75mA-10
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
 <td>39 uH</td>
-<td>B78108S1393K</td>
+<td>78F390J-RC</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/EPCOS-TDK/B78108S1393K?qs=v4Mlc8l4PHko%252B34bOP%252BefA%3D%3D
+https://www.mouser.com/ProductDetail/Bourns/78F390J-RC?qs=K71CbTWHhEpRlsIFjD9zWQ%3D%3D
 </td>
 </tr>
 <tr>
@@ -633,11 +618,11 @@ https://www.mouser.com/ProductDetail/EPCOS-TDK/B78108S1393K?qs=v4Mlc8l4PHko%252B
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
 <td>B,BL,BL 10uH</td>
-<td>B78108S1103K</td>
+<td>78F100J-RC</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/?qs=v4Mlc8l4PHkBHom%2F4JKV%2Fg%3D%3D
+https://www.mouser.com/ProductDetail/Bourns/78F100J-RC?qs=Smo38dYslrwlEz%2F0IKqLAA%3D%3D
 </td>
 </tr>
 <tr>
@@ -645,23 +630,23 @@ https://www.mouser.com/ProductDetail/?qs=v4Mlc8l4PHkBHom%2F4JKV%2Fg%3D%3D
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
 <td>B,R,B, 120uH</td>
-<td>B78108S1124J</td>
+<td>78F121J-RC</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/EPCOS-TDK/B78108S1124J?qs=v4Mlc8l4PHnAHBTyynV2DA%3D%3D
+https://www.mouser.com/ProductDetail/Bourns/78F121J-RC?qs=Fo5fK3BJxPpmhdPPkFAlVw%3D%3D
 </td>
 </tr>
 <tr>
 <td>L14</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
-<td>2.2 uH</td>
-<td>B78108S1222K009</td>
+<td>2.7 uH</td>
+<td>78F2R7K-RC</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/EPCOS-TDK/B78108S1222K009?qs=%2FsLciWRBLmD8fmK8TYNdew%3D%3D
+https://www.mouser.com/ProductDetail/Bourns/78F2R7K-RC?qs=knT5ItE8lN7gmmyhTB3rbA%3D%3D
 </td>
 </tr>
 <tr>
@@ -689,7 +674,7 @@ https://www.mouser.com/ProductDetail/Amphenol-Commercial-Products/L717SDE09PA4CH
 </td>
 </tr>
 <tr>
-<td>J4</td>
+<td>J4A</td>
 <td>Solid ribbon cable</td>
 <td>8 pin through hole SIP</td>
 <td>Custom part, metal wires encased in plastic SIP</td>
@@ -717,10 +702,7 @@ https://www.mouser.com/ProductDetail/571-5530841-2
 <td>Crystal</td>
 <td>2 pin radial</td>
 <td>7.159090 Mhz</td>
-<td>
-
-<span dir="">LFXTAL012626Bulk</span>
-</td>
+<td>LFXTAL012626Bulk</td>
 <td>Mouser</td>
 <td>
 
@@ -849,30 +831,23 @@ https://www.mouser.com/ProductDetail/CUI-Devices/RCJ-041?qs=WyjlAZoYn52BTmz2mkbj
 <td>Electrolytic Polarized Capactior</td>
 <td>2 pin radial</td>
 <td>10uF 16V</td>
+<td>ECA-1HHG100I</td>
+<td>Mouser</td>
 <td>
 
-<div>TM10/16</div></td>
-<td>
-
-<div>Jameco</div></td>
-<td>
-
-<div>
-
-https://www.jameco.com/z/TM10-16-Jameco-ValuePro-10-uF-16-Volt-Tantalum-Capacitor_94060.html
-
-</div></td>
+https://www.mouser.com/ProductDetail/667-ECA-1HHG100I
+</td>
 </tr>
 <tr>
 <td>RF_C1</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>102 (1000 pF)</td>
-<td>DC.001</td>
-<td>Jameco</td>
+<td>FG28C0G1H102JNT06</td>
+<td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC-001-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-001uF-50V-plusmn20-37_15190.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G1H102JNT06?qs=qf2ddTMq67X1l8D%2FTJ1bdA%3D%3D
 </td>
 </tr>
 <tr>
@@ -880,68 +855,47 @@ https://www.jameco.com/z/DC-001-Jameco-ValuePro-Capacitor-Ceramic-Disc-0-001uF-5
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>V103J (10000 pF)</td>
+<td>FG28X7R1H103KNT06</td>
+<td>Mouser</td>
 <td>
 
-<div>DC0.01/50</div></td>
-<td>
-
-<div>Jameco</div></td>
-<td>
-
-<div>
-
-https://www.jameco.com/z/DC-01-50-James-Electronics-Ceramic-Disc-Capacitor-0-01uF-50-VDC-20-80-6mm-Body-Diameter_2301271.html
-
-</div></td>
+https://www.mouser.com/ProductDetail/TDK/FG28X7R1H103KNT06?qs=qf2ddTMq67XiPcJGpX8wgQ%3D%3D
+</td>
 </tr>
 <tr>
 <td>RF_C4, RF_C5, RF_C7</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>47J (47 pF)</td>
+<td>FG28C0G2A470JNT06</td>
+<td>Mouser</td>
 <td>
 
-<div>DC47</div></td>
-<td>
-
-<div>Jameco</div></td>
-<td>
-
-<div>
-
-https://www.jameco.com/z/DC47-Jameco-ValuePro-Capacitor-Ceramic-Disc-47pF-50V-20-\\\\\\\\\\\\\\\_15512.html
-
-</div></td>
+https://www.mouser.com/ProductDetail/TDK/FG28C0G2A470JNT06?qs=icAhCOE9TbjoBT0rP6nRqQ%3D%3D
+</td>
 </tr>
 <tr>
 <td>RF_C6, RF_C9</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>82J (82 pF)</td>
+<td>FG18C0G1H820JNT06</td>
+<td>Mouser</td>
 <td>
 
-<div>562R10TSQ82</div></td>
-<td>
-
-<div>Mouser</div></td>
-<td>
-
-<div>
-
-https://www.mouser.com/ProductDetail/Vishay/562R10TSQ82?qs=EsFwWZAkQ9evd68%252B4151DQ%3D%3D
-
-</div></td>
+https://www.mouser.com/ProductDetail/TDK/FG18C0G1H820JNT06?qs=icAhCOE9TbjZsB3ArZQ8%252BA%3D%3D
+</td>
 </tr>
 <tr>
 <td>RF_C11</td>
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>271J (270 pF)</td>
-<td>DC270</td>
+<td>FG28C0G2A271JNT06</td>
 <td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC270-James-Electronics-Ceramic-Disc-Capacitor-270pF-50-VDC-10-4mm-Body-Diameter_2301975.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G2A271JNT06?qs=icAhCOE9TbhZutU2r%252BZNhw%3D%3D
 </td>
 </tr>
 <tr>
@@ -949,11 +903,11 @@ https://www.jameco.com/z/DC270-James-Electronics-Ceramic-Disc-Capacitor-270pF-50
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>10 (10 pF)</td>
-<td>DC10/50</td>
+<td>FG28C0G1H100DNT06</td>
 <td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC10-50-Jameco-ValuePro-10pF-Ceramic-Disc-Capacitor-50V-plusmn-10-\_15333.html
+https://www.mouser.com/ProductDetail/TDK/FG28C0G1H100DNT06?qs=qf2ddTMq67XUsbVaVdAY7A%3D%3D
 </td>
 </tr>
 <tr>
@@ -961,11 +915,11 @@ https://www.jameco.com/z/DC10-50-Jameco-ValuePro-10pF-Ceramic-Disc-Capacitor-50V
 <td>Ceramic Disc Capacitor, green</td>
 <td>2 pin disc</td>
 <td>20J (20 pF) Tan</td>
-<td>DC20</td>
+<td>SR211A200JAR</td>
 <td>Mouser</td>
 <td>
 
-https://www.jameco.com/z/DC20-James-Electronics-Ceramic-Disc-Capacitor-20pF-50-VDC-20-5mm-Body-Diameter_2301479.html
+https://www.mouser.com/ProductDetail/581-SR211A200JAR
 </td>
 </tr>
 <tr>
@@ -1080,10 +1034,7 @@ www.ebay.com
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>Br,Bl,R gold 1k 5%</td>
-<td>
-
-<span dir="">CF1/4W102JRC</span>
-</td>
+<td>CF1/4W102JRC</td>
 <td>Jameco</td>
 <td>
 
@@ -1095,10 +1046,7 @@ https://www.jameco.com/z/CF1-4W102JRC-Jameco-ValuePro-Resistor-Carbon-Film-1k-Oh
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>O,W,O gold 39k 5%</td>
-<td>
-
-<span dir="">CF1/4W393JRC</span>
-</td>
+<td>CF1/4W393JRC</td>
 <td>Jameco</td>
 <td>
 
