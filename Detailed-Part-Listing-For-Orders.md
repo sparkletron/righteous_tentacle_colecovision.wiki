@@ -602,7 +602,7 @@ https://www.jameco.com/z/1N914TR-Major-Brands-Diode-1N914-Switching-100V-75mA-10
 </td>
 </tr>
 <tr>
-<td>L17, L15, L9</td>
+<td>L15, L9</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
 <td>42 uH</td>
@@ -614,15 +614,27 @@ https://www.mouser.com/ProductDetail/Bourns/78F390J-RC?qs=K71CbTWHhEpRlsIFjD9zWQ
 </td>
 </tr>
 <tr>
+<td>L17</td>
+<td>Encapsulated Inductor Coil</td>
+<td>2 pin radial</td>
+<td>42 uH</td>
+<td>B78108S1393K</td>
+<td>Mouser</td>
+<td>
+
+https://www.mouser.com/ProductDetail/EPCOS-TDK/B78108S1393K?qs=v4Mlc8l4PHko%252B34bOP%252BefA%3D%3D
+</td>
+</tr>
+<tr>
 <td>L2, L3, L4, L10</td>
 <td>Encapsulated Inductor Coil</td>
 <td>2 pin radial</td>
 <td>B,BL,BL 10uH</td>
-<td>78F100J-RC</td>
+<td>B78108S1103K</td>
 <td>Mouser</td>
 <td>
 
-https://www.mouser.com/ProductDetail/Bourns/78F100J-RC?qs=Smo38dYslrwlEz%2F0IKqLAA%3D%3D
+https://www.mouser.com/ProductDetail/871-B78108S1103K
 </td>
 </tr>
 <tr>
