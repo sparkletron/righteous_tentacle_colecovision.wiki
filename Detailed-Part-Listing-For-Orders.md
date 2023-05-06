@@ -95,11 +95,11 @@ www.ebay.com
 <td>IC Analog Switch</td>
 <td>DIP-16</td>
 <td>HEF4066BP</td>
-<td>74HC4066</td>
+<td>CD4066</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HC4066-Major-Brands-IC-74HC4066-Quad-Bidirectional-Analog-Switch_45971.html
+https://www.jameco.com/z/CD4066BE-Major-Brands-IC-CD4066-QUAD-BILATERAL-SWITCH_13186.html
 </td>
 </tr>
 <tr>
@@ -279,7 +279,7 @@ https://www.mouser.com/ProductDetail/TDK/FG28C0G2A470JNT06?qs=icAhCOE9TbjoBT0rP6
 <td>C91</td>
 <td>Ceramic Disc Capacitor, Green</td>
 <td>2 Pin Disc</td>
-<td>151J, 150pF</td>
+<td>151J, 150pF. Optional part for VDP clock issues in the 12pf to 150pf range. </td>
 <td>FG28C0G1H151JNT06</td>
 <td>Mouser</td>
 <td>
@@ -396,10 +396,22 @@ https://www.jameco.com/z/CF1-4W223JRC-Jameco-ValuePro-Resistor-Carbon-Film-22k-O
 </td>
 </tr>
 <tr>
-<td>R25, R79, R21, R1</td>
+<td>R25, R21, R1</td>
 <td>Carbon 1/4 watt resistor</td>
 <td>2 pin axle</td>
 <td>B,GRN,R Gold, 1.5k 5%</td>
+<td>CF1/4W152JRC</td>
+<td>Jameco</td>
+<td>
+
+https://www.jameco.com/z/CF1-4W152JRC-Jameco-ValuePro-Resistor-Carbon-Film-1-5k-Ohm-1-4-Watt-5-\\\\\\\_690902.html
+</td>
+</tr>
+<tr>
+<td>R79</td>
+<td>Carbon 1/4 watt resistor</td>
+<td>2 pin axle</td>
+<td>B,GRN,R Gold, 1.5k 5%. Optional value that can range from 470 ohm to 1.5k. Helps with video output brightness.</td>
 <td>CF1/4W152JRC</td>
 <td>Jameco</td>
 <td>
