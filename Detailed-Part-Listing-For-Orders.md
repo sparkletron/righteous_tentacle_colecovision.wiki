@@ -825,14 +825,17 @@ www.ebay.com
 <td>RF_VL1</td>
 <td>Variable Coil</td>
 <td>Tin can</td>
-<td>73279 I261 (M41 SUMIDA) (8 to 16 uh per ADAM schematic, and tests with LCR)</td>
-<td>SLOT TEN-5-07</td>
+<td>73279 I261 (M41 SUMIDA) (8 to 16 uh per ADAM schematic, and tests with LCR) CONTAINS 82 pf capacitor.</td>
 <td>
-Coilcraft Direct
+SLOT TEN-3-09 + 22 pf capacitor (FG28C0G1H220JNT06)
+Why is this different? After testing with the coilcraft designers kit, the values that match didn't work. Why? Not exactly sure at the moment.
+Solder capacitor across Variable inductor leads.
+<td>
+Coilcraft Direct - Mouser
 </td>
 <td>
-
-https://www.coilcraft.com/en-us/products/rf/tunable-rf-inductors/vertical-mount/slot10/slot-ten-5-07/
+https://www.mouser.com/ProductDetail/TDK/FG28C0G1H220JNT06?qs=qf2ddTMq67XobKZq361olw%3D%3D
+https://www.coilcraft.com/en-us/products/rf/tunable-rf-inductors/vertical-mount/slot10/slot-ten-3-09/
 </td>
 </tr>
 <tr>
@@ -974,9 +977,9 @@ Measures 1.4 uH (betting this is just the leads causing issues, to small to inse
 
 0\.15 inch inside diameter (1/8 th diameter tube used?)
 
-0\.031 inch wire thickness (20 AWG)
+0\.0253 inch wire thickness (22 AWG)
 
-Online calculator approximates 0.04 uH to be 5 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+Online calculator approximates 0.04 uH to be 6 turns at 22 AWG, that would be close since I count the leads which shouldn't be counted
 </td>
 <td>
 
@@ -986,7 +989,7 @@ Jameco
 </td>
 <td>
 
-https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098398.html
+https://www.jameco.com/z/22MAG-Jameco-ValuePro-Magnet-Wire-22-AWG-129-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098401.html?CID=MERCH
 </td>
 </tr>
 <tr>
@@ -995,7 +998,7 @@ https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb
 <td>2 pin axle</td>
 <td>
 
-15 turn wound air coil (green)
+14 turn wound air coil (green)
 
 Coleco adam schematic says 0.7 uH
 </td>
@@ -1005,14 +1008,14 @@ Measures 1.4 uH (betting this is just the leads causing issues, to small to inse
 
 0\.15 inch inside diameter (1/8 th diameter tube used?)
 
-0\.031 inch wire thickness (20 AWG)
+0\.0253 inch wire thickness (22 AWG)
 
-Online calculator approximates 0.7 uH to be 13 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted.
+Online calculator approximates 0.7 uH to be 14 turns at 22 AWG, that would be close since I count the leads which shouldn't be counted.
 </td>
 <td>Home Made, Jameco</td>
 <td>
 
-https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098398.html
+https://www.jameco.com/z/22MAG-Jameco-ValuePro-Magnet-Wire-22-AWG-129-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098401.html?CID=MERCH
 </td>
 </tr>
 <tr>
@@ -1031,14 +1034,14 @@ Measures 1.5 uH (betting this is just the leads causing issues, to small to inse
 
 0\.15 inch inside diameter (1/8 th diameter tube used?)
 
-0\.031 inch wire thickness (20 AWG)
+0\.0253 inch wire thickness (22 AWG)
 
-Online calculator approximates 0.01 uH to be 3 turns at 20 AWG, that would be close since I count the leads which shouldn't be counted
+Online calculator approximates 0.01 uH to be 4 turns at 22 AWG, that would be close since I count the leads which shouldn't be counted
 </td>
 <td>Home Made, Jameco</td>
 <td>
 
-https://www.jameco.com/z/20MAG-Jameco-ValuePro-Magnet-Wire-20-AWG-81-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098398.html
+https://www.jameco.com/z/22MAG-Jameco-ValuePro-Magnet-Wire-22-AWG-129-Feet-1-4-lb-Plain-Enamel-Nylon-Insulated_2098401.html?CID=MERCH
 </td>
 </tr>
 <tr>
