@@ -49,7 +49,6 @@ Each Phase and requirement is tied to an issue. Click on the issue number to see
   4. <span dir="">100% compatible with the original Colecovision and its accessories. </span> #28
   5. <span dir="">Must meet or exceed original design in reliability.</span> #28
   6. Create 3D printed enclosure without trays. #26
-  7. Create RGB genesis compatible output for HDMI. #41
 - Phase 7 - Testing
   1. Test fit PCB to 3D printer case #29
   2. Test fit PCB to original case #30
