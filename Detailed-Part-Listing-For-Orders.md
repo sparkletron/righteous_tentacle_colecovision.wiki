@@ -828,14 +828,18 @@ www.ebay.com
 <td>73279 I261 (M41 SUMIDA) (8 to 16 uh per ADAM schematic, and tests with LCR) CONTAINS 82 pf capacitor.</td>
 <td>
 SLOT TEN-3-09 + 22 pf capacitor (FG28C0G1H220JNT06)
+
 Why is this different? After testing with the coilcraft designers kit, the values that match didn't work. Why? Not exactly sure at the moment.
 Solder capacitor across Variable inductor leads.
 <td>
 Coilcraft Direct - Mouser
 </td>
 <td>
+
 https://www.mouser.com/ProductDetail/TDK/FG28C0G1H220JNT06?qs=qf2ddTMq67XobKZq361olw%3D%3D
+
 https://www.coilcraft.com/en-us/products/rf/tunable-rf-inductors/vertical-mount/slot10/slot-ten-3-09/
+
 </td>
 </tr>
 <tr>
