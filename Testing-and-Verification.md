@@ -64,7 +64,15 @@ u22 VDP clock with no game inserted to the device, at idle, with a image on scre
 
 #### VDP RAM
 
+<img src="https://raw.githubusercontent.com/sparkletron/righteous_tentacle_colecovision/master/pics/signals/analog/VDP_ad_at_idle_no_game.png" alt="" width="50%" height="50%">
+
+VDP RAM ad0 to 7 with no game inserted to the device, at idle, with a image on screen. These should be close to 0 to 4/5 volts. Any signals that are much smaller (say half or less) indicate bad RAM.
+
 #### VDP
+
+<img src="https://raw.githubusercontent.com/sparkletron/righteous_tentacle_colecovision/master/pics/signals/analog/VDP_csw_at_startup_no_game.png" alt="" width="50%" height="50%">
+
+VDP csw with no game inserted to the device, at idle, with a image on screen. Only writes are performed at startup.
 
 ### Analog Captures of Analog Signals
 
