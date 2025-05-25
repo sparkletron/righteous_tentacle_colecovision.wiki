@@ -152,14 +152,14 @@ https://www.jameco.com/z/74LS05-Major-Brands-IC-74LS05-HEX-INVERTER-Open-Collect
 </tr>
 <tr>
 <td>U24</td>
-<td>IC Quad 2-input NAND gate</td>
+<td>IC Quad 2-input NAND gate (LS SERIES ONLY)</td>
 <td>DIP-14</td>
 <td>DM74LS00N</td>
-<td>74HCT00</td>
+<td>74LS00</td>
 <td>Jameco</td>
 <td>
 
-https://www.jameco.com/z/74HCT00-Major-Brands-IC-74HCT00-QUAD-2-INPUT-POSITIVE-NAND-GATE_44871.html
+https://www.jameco.com/z/SN74LS00N-Texas-Instruments-IC-74LS00-Quad-2-Input-Positive-NAND-Gate-DIP-14_46252.html
 </td>
 </tr>
 <tr>
